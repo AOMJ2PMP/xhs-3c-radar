@@ -1,0 +1,1633 @@
+{
+  "defaultEditionId": "2026-11",
+  "editions": [
+    {
+      "id": "2026-11",
+      "kind": "monthly",
+      "label": "2026 年 11 月刊（近 30 日全量）",
+      "dateRange": "2026-09-10 至 2026-11-25",
+      "stats": {
+        "total": 131,
+        "naturalTotal": 53,
+        "naturalRate": 40.5,
+        "adTotal": 59,
+        "clusterCount": 7
+      },
+      "overview": "本期共收录 5 个品牌 131 篇 3C 样本，其中通过分层门槛进入自然 UGC 池的有 53 篇（占比 40.5%），商业报备与疑似软广 59 篇。各品牌中，华为样本商业度均值为 47%（自然占比 38.7%），高于 Apple 的 33% 与 OPPO 的 29%，主要受音频与新品集中报备拉高。自然讨论最集中的两条主线分别是“折叠屏主力机可用性：华为阔折叠/Mate X8 vs iPhone Duo”（14 篇自然帖、78,398 条评论）与“智能手表轻薄化、健康监测付费墙与售后争议”。",
+      "wordingCheckPassed": true,
+      "wordingIssues": [],
+      "byBrand": {
+        "huawei": {
+          "total": 62,
+          "natural": 24,
+          "naturalRate": 38.7,
+          "adCount": 34,
+          "commercialRate": 47,
+          "avgScore": 53,
+          "medianCmtRatio": 15.8
+        },
+        "apple": {
+          "total": 58,
+          "natural": 35,
+          "naturalRate": 60.3,
+          "adCount": 19,
+          "commercialRate": 33,
+          "avgScore": 67,
+          "medianCmtRatio": 14.1
+        },
+        "xiaomi": {
+          "total": 16,
+          "natural": 9,
+          "naturalRate": 56.3,
+          "adCount": 7,
+          "commercialRate": 41,
+          "avgScore": 59,
+          "medianCmtRatio": 7.3
+        },
+        "oppo": {
+          "total": 20,
+          "natural": 11,
+          "naturalRate": 55,
+          "adCount": 3,
+          "commercialRate": 29,
+          "avgScore": 71,
+          "medianCmtRatio": 33.3
+        },
+        "vivo": {
+          "total": 13,
+          "natural": 3,
+          "naturalRate": 23.1,
+          "adCount": 3,
+          "commercialRate": 39,
+          "avgScore": 61,
+          "medianCmtRatio": 9.9
+        }
+      },
+      "sections": [
+        {
+          "id": "brand_health",
+          "title": "品牌生态与商业度",
+          "lead": "华为自然 UGC 占比 38.7%，OPPO 与 vivo 的自然讨论帖评赞比中位数更高。"
+        },
+        {
+          "id": "top_clusters",
+          "title": "本期重点消费议题",
+          "lead": "共归集出 7 个独立议题，按自然发帖数与评赞比排序，排除商业点赞干扰。"
+        },
+        {
+          "id": "rival_signals",
+          "title": "竞品自然口碑与问题",
+          "lead": "精选 6 篇竞品高真实度原帖，聚焦用户自发认可的亮点与暴露出的体验短板。"
+        },
+        {
+          "id": "huawei_review",
+          "title": "华为自然声量与商业投放对照",
+          "lead": "对照华为自然高互动样本与模板化报备样本，定位可复用的真实表达与需收紧的投放套路。"
+        }
+      ],
+      "clusters": [
+        {
+          "id": "foldable_battle",
+          "title": "折叠屏主力机可用性：华为阔折叠/Mate X8 vs iPhone Duo",
+          "category": "foldable",
+          "summary": "多篇自然反馈将苹果首代折叠屏 iPhone Duo 定位为“娱乐辅助位”，吐槽单手难开、拍照别扭与发货排期长；华为 Pura X Max 阔折叠凭借单手开合、日常细节和成熟适配承接了明显的果粉换机需求。",
+          "brands": [
+            "huawei",
+            "apple",
+            "xiaomi"
+          ],
+          "totalCount": 27,
+          "naturalCount": 14,
+          "adCount": 10,
+          "medianCmtRatio": 40,
+          "totalComments": 78398,
+          "heatScore": 93,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6aef12c8000000000b023ece",
+              "title": "都2027了 谁还买华为啊！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 281,
+              "cmtLikeRatio": 134.4,
+              "goldenQuote": "苹果在商圈疯狂转圈圈忍不了！华为店里的换机克隆舱20分钟就把微信资料全导过来了！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aef12c8000000000b023ece?xsec_token=MBqql8T7Zrn3SocQ03PBhKLQwexIafWR6GiHDdHZs0W-U=&xsec_source=pc_pgy",
+              "topComment": "小陈很嗨皮：好用吗？我也想果转华为。怕会卡什么的还在纠结[笑哭R]"
+            },
+            {
+              "noteId": "6ae5f38b000000001202d53f",
+              "title": "太爱我的阔折叠啦！！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 134,
+              "cmtLikeRatio": 17,
+              "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+              "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+            },
+            {
+              "noteId": "6ae3cb56000000001201c0af",
+              "title": "iPhone Duo.你让我怎么拍照！",
+              "primaryBrand": "apple",
+              "score": 83,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3725,
+              "cmtLikeRatio": 8.8,
+              "goldenQuote": "iPhone Duo，你让我怎么拍照！（241万曝光，3725条真实吐槽）",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae3cb56000000001201c0af?xsec_token=MB0K6DySNRheCuv_nbzxeJIKI9b2dXBOcOC7Z3aqx4HFg=&xsec_source=pc_pgy",
+              "topComment": "风继续吹：这不是挺好看吗"
+            },
+            {
+              "noteId": "6aed4fd00000000009003854",
+              "title": "IPHONE DUO从一开始就是一个辅助位",
+              "primaryBrand": "apple",
+              "score": 89,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 258,
+              "cmtLikeRatio": 15,
+              "goldenQuote": "iPhone Duo 从一开始就是一个辅助位：内屏不能弄脏否则显廉价，适合苹果全家桶当娱乐机。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aed4fd00000000009003854?xsec_token=MB-yg69qMkGHl0SLuw5k_PImeseUF-UivXeuP3WElgeeQ=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "watch_thin_health_service",
+          "title": "智能手表轻薄化、健康监测付费墙与售后争议",
+          "category": "wearable",
+          "summary": "穿戴用户一边在呼吁“更轻薄、推出超薄圆表盘”，一边在对比表盘会员费、免费情绪睡眠监测与维修报价；Apple Watch 维修费高于购机价引发售后信任讨论，儿童表市场仍受小天才社交圈制约。",
+          "brands": [
+            "huawei",
+            "apple",
+            "xiaomi",
+            "oppo"
+          ],
+          "totalCount": 24,
+          "naturalCount": 14,
+          "adCount": 8,
+          "medianCmtRatio": 56,
+          "totalComments": 14904,
+          "heatScore": 92,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6ae5f38b000000001202d53f",
+              "title": "太爱我的阔折叠啦！！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 134,
+              "cmtLikeRatio": 17,
+              "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+              "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+            },
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6addc1a0000000003300cdca",
+              "title": "后悔买苹果S12了",
+              "primaryBrand": "apple",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 420,
+              "cmtLikeRatio": 14.7,
+              "goldenQuote": "后悔买苹果S12了！表盘还要开会员、血压测不了，怀念之前华为GT5的情绪健康助手和睡眠监测！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6addc1a0000000003300cdca?xsec_token=MBhiGk02qUxc2cOoDnomBEdAYgkAbLjWhDtqSRzoP0Xyw=&xsec_source=pc_pgy",
+              "topComment": "没有榴莲吗：可以换其他的软件啊 我用的amood 有很多免费的图案 app也没那么多弯弯绕绕"
+            },
+            {
+              "noteId": "6affc83f00000000180393aa",
+              "title": "华为我真的沉默了",
+              "primaryBrand": "huawei",
+              "score": 90,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 237,
+              "cmtLikeRatio": 143.6,
+              "goldenQuote": "你是说 Watch Air 只有我 Watch D2 一半厚？喜欢方表的有福了，质感好好！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6affc83f00000000180393aa?xsec_token=MBeEhnZos7Ka1PoKP1MSPASLhcyBFBe7zl0gSTp43Z-Ow=&xsec_source=pc_pgy",
+              "topComment": "怼怼：华为请快出超薄圆表盘[微笑R]"
+            }
+          ]
+        },
+        {
+          "id": "cross_switch_ecosystem",
+          "title": "跨品牌换机、生态迁移与长期耐用度讨论",
+          "category": "ecosystem",
+          "summary": "果粉换国产最集中的顾虑仍是“微信资料迁移”与“能否流畅用三四年”。华为门店 20 分钟克隆舱迁移和小米的跨苹果双持互联均获得了高互动自然传播。",
+          "brands": [
+            "huawei",
+            "apple",
+            "oppo",
+            "xiaomi"
+          ],
+          "totalCount": 10,
+          "naturalCount": 10,
+          "adCount": 0,
+          "medianCmtRatio": 40,
+          "totalComments": 13395,
+          "heatScore": 82,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6aef12c8000000000b023ece",
+              "title": "都2027了 谁还买华为啊！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 281,
+              "cmtLikeRatio": 134.4,
+              "goldenQuote": "苹果在商圈疯狂转圈圈忍不了！华为店里的换机克隆舱20分钟就把微信资料全导过来了！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aef12c8000000000b023ece?xsec_token=MBqql8T7Zrn3SocQ03PBhKLQwexIafWR6GiHDdHZs0W-U=&xsec_source=pc_pgy",
+              "topComment": "小陈很嗨皮：好用吗？我也想果转华为。怕会卡什么的还在纠结[笑哭R]"
+            },
+            {
+              "noteId": "6ae5f38b000000001202d53f",
+              "title": "太爱我的阔折叠啦！！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 134,
+              "cmtLikeRatio": 17,
+              "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+              "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+            },
+            {
+              "noteId": "6b0074d0000000001c030be1",
+              "title": "oppo现在可以像苹果一样用三四年吗？",
+              "primaryBrand": "oppo",
+              "score": 91,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 1245,
+              "cmtLikeRatio": 239.4,
+              "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+              "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+            },
+            {
+              "noteId": "6adf03a9000000001802d527",
+              "title": "谁说新时代没有QQ关联",
+              "primaryBrand": "xiaomi",
+              "score": 84,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 3488,
+              "cmtLikeRatio": 2.5,
+              "goldenQuote": "谁说新时代没有QQ关联（小米+苹果双持互联狂揽13.7万赞、6万收藏）。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6adf03a9000000001802d527?xsec_token=MBI5F7gdYGpA579c3UaRrJey4xw2_X63kT04vhEuO3PNI=&xsec_source=pc_pgy",
+              "topComment": "momos60：看到大家都是想着工作和亲人我好欣慰，真的0个人关心男的爱上哪上哪（仅代表我个人看法）"
+            }
+          ]
+        },
+        {
+          "id": "audio_seeding_vs_pain",
+          "title": "耳夹/真无线耳机：高密度商单投放与续航/翻译刚需",
+          "category": "audio",
+          "summary": "华为 FreeClip 2 热门前排呈现极高的报备商单和模板通稿密度；而自然讨论中，用户真正关心的是 AirPods AI 实时翻译、耳机两年后电池衰减维修以及耳饰/保护壳配件生态。",
+          "brands": [
+            "huawei",
+            "apple",
+            "xiaomi"
+          ],
+          "totalCount": 26,
+          "naturalCount": 9,
+          "adCount": 17,
+          "medianCmtRatio": 15,
+          "totalComments": 13898,
+          "heatScore": 75,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6aeca21d000000000303b60e",
+              "title": "「Demo｜AirPods新玩法」",
+              "primaryBrand": "apple",
+              "score": 90,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 1734,
+              "cmtLikeRatio": 10.9,
+              "goldenQuote": "竟然可以调用 AirPods 里的陀螺仪和表面触控来实现鼠标的效果！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aeca21d000000000303b60e?xsec_token=MBrdg9nxbIOnZEGCLq1CnsNtXCkr2qeIwo2uFtAjOw-Ug=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6aed4fd00000000009003854",
+              "title": "IPHONE DUO从一开始就是一个辅助位",
+              "primaryBrand": "apple",
+              "score": 89,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 258,
+              "cmtLikeRatio": 15,
+              "goldenQuote": "iPhone Duo 从一开始就是一个辅助位：内屏不能弄脏否则显廉价，适合苹果全家桶当娱乐机。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aed4fd00000000009003854?xsec_token=MB-yg69qMkGHl0SLuw5k_PImeseUF-UivXeuP3WElgeeQ=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b064c6b0000000023010c7c",
+              "title": "华为这次真的大方，华为商城被兑空了",
+              "primaryBrand": "huawei",
+              "score": 85,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3719,
+              "cmtLikeRatio": 151.3,
+              "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "subsidy_channel_gap",
+          "title": "鸿蒙积分、国补与线下门店补贴落地差异",
+          "category": "ecosystem",
+          "summary": "鸿蒙 1 亿台积分叠加店补与国补直接拉爆了耳机和手表的自然求购热度，但评论区反馈线上热门款已兑空且各地线下门店补贴金额口径不一致，存在导流承接机会。",
+          "brands": [
+            "huawei",
+            "apple",
+            "xiaomi"
+          ],
+          "totalCount": 10,
+          "naturalCount": 3,
+          "adCount": 7,
+          "medianCmtRatio": 131.2,
+          "totalComments": 6332,
+          "heatScore": 73,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6afae8a9000000002a02dd32",
+              "title": "天津消协三问苹果公司",
+              "primaryBrand": "apple",
+              "score": 86,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 368,
+              "cmtLikeRatio": 13.7,
+              "goldenQuote": "2209元买的 Apple Watch S10 故障，官方维修费要2309元还拒接消协约谈！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afae8a9000000002a02dd32?xsec_token=MBpeHmfI6SwWIDNM8jQ6l8cM5-cJ00e0WdAlAQfOVxHjM=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b064c6b0000000023010c7c",
+              "title": "华为这次真的大方，华为商城被兑空了",
+              "primaryBrand": "huawei",
+              "score": 85,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3719,
+              "cmtLikeRatio": 151.3,
+              "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6aca1b3a000000000a021eca",
+              "title": "电话手表怎么选✨价格梯队整理好啦",
+              "primaryBrand": "huawei",
+              "score": 42,
+              "verdict": "soft_ad",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 29,
+              "cmtLikeRatio": 5.4,
+              "goldenQuote": "大牌梯队：Apple、华为，预算充足功能全面。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aca1b3a000000000a021eca?xsec_token=MBcgqV2gKNlW1hfbwbbMNyqRZjWY7CN2wNNkJ4AI0kFUU=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "camera_ai_backlash",
+          "title": "手机影像过度 AI 算法反感与原生色彩偏好",
+          "category": "phone",
+          "summary": "真实用户在评论区集中吐槽部分机型的相机自动 AI 优化过重（甚至分享“拍完 5 秒清后台躲避优化”的土办法）；相比参数宣传，用户更关注 6 秒实况、直出调色和自然肤质还原。",
+          "brands": [
+            "huawei",
+            "apple",
+            "vivo",
+            "oppo",
+            "xiaomi"
+          ],
+          "totalCount": 17,
+          "naturalCount": 5,
+          "adCount": 9,
+          "medianCmtRatio": 31.7,
+          "totalComments": 32653,
+          "heatScore": 70,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6ae5f38b000000001202d53f",
+              "title": "太爱我的阔折叠啦！！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 134,
+              "cmtLikeRatio": 17,
+              "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+              "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+            },
+            {
+              "noteId": "6aed352b000000002b02b574",
+              "title": "vivo相机，没什么事的话你别自动ai了呗",
+              "primaryBrand": "vivo",
+              "score": 95,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 526,
+              "cmtLikeRatio": 31.7,
+              "goldenQuote": "vivo 相机，没什么事的话你别自动 AI 了呗！真人一股 AI 感，怎么关闭自动优化呀？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6aed352b000000002b02b574?xsec_token=MB-yg69qMkGHl0SLuw5k_PIrqlf-5UE0ah7y-2ZZPb5F4=&xsec_source=pc_pgy",
+              "topComment": "好想出去玩^^：别逗我笑了，vivo。就算要 AI ，也来点真实的吧。这个月亮是什么意思[捂脸R]"
+            },
+            {
+              "noteId": "6b0074d0000000001c030be1",
+              "title": "oppo现在可以像苹果一样用三四年吗？",
+              "primaryBrand": "oppo",
+              "score": 91,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 1245,
+              "cmtLikeRatio": 239.4,
+              "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+              "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+            },
+            {
+              "noteId": "6afed391000000001b01ce68",
+              "title": "大三学生用手机拍的短片入围金鸡了",
+              "primaryBrand": "oppo",
+              "score": 90,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 163,
+              "cmtLikeRatio": 2.8,
+              "goldenQuote": "全片由 OPPO Find X9 Pro 在重庆古镇拍摄，入围华为金鸡手机电影计划，感谢两边的认可！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afed391000000001b01ce68?xsec_token=MBBnIGOh1JRcF7yLWloftv5OLGICIxxmT6lBB9yPbHHAU=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "screen_eye_comfort",
+          "title": "屏幕低频调光护眼与日常微功能体验",
+          "category": "phone",
+          "summary": "从华为换至 iPhone 17 标准版后的屏幕眼部不适帖引发千条共鸣；同时，节假日闹钟、截图转发即删、免费手机办公套件等细分日常功能比宏观硬件参数更能打动普通用户。",
+          "brands": [
+            "apple",
+            "huawei",
+            "xiaomi",
+            "vivo"
+          ],
+          "totalCount": 7,
+          "naturalCount": 5,
+          "adCount": 1,
+          "medianCmtRatio": 17,
+          "totalComments": 14237,
+          "heatScore": 65,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6ad0da0d000000001303edce",
+              "title": "用苹果一个月真的快瞎了🆘",
+              "primaryBrand": "apple",
+              "score": 100,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 1064,
+              "cmtLikeRatio": 23.7,
+              "goldenQuote": "大学用了四年华为一点事都没有，一个月前换了苹果17标准版，眼睛又干又涩快瞎了🆘",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ad0da0d000000001303edce?xsec_token=MBiA5rCWTZ99YwrCzSLqPbtmqVW6QiA_svy3TFg74h_Yc=&xsec_source=pc_pgy",
+              "topComment": "摸鱼划水：苹果的OLED是有名的低频调光瞎眼屏，唯一的解决办法就是换手机，贴膜设置里改白点值什么的都没用。"
+            },
+            {
+              "noteId": "6ae5f38b000000001202d53f",
+              "title": "太爱我的阔折叠啦！！",
+              "primaryBrand": "huawei",
+              "score": 98,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 134,
+              "cmtLikeRatio": 17,
+              "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+              "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+            },
+            {
+              "noteId": "6ae95a4a0000000003016575",
+              "title": "小米今年最好玩的新品，只卖99元",
+              "primaryBrand": "xiaomi",
+              "score": 86,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 194,
+              "cmtLikeRatio": 8.5,
+              "goldenQuote": "小米今年最好玩的新品不是手机，而是被极客改成 AI 编程语音手柄的99元遥控器。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6ae95a4a0000000003016575?xsec_token=MBr1JDRAHOoZVwToStTyB0BSViUn2psKWpf3r8hx43Zmc=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6af1afbf000000003502642b",
+              "title": "华华，是朕来迟了了（十年果粉转华为）",
+              "primaryBrand": "huawei",
+              "score": 79,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 779,
+              "cmtLikeRatio": 63,
+              "goldenQuote": "在闺蜜发给我第一张 Pura X Max 后立刻去直营店，阔折叠截图既高效又暗戳戳显审美。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6af1afbf000000003502642b?xsec_token=MB4NLcji-yWkTYyaa0VW0k_Pl7l-KTuZHzG84LN2xqnsI=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        }
+      ],
+      "rivalNoteIds": [
+        "6afaff69000000002b007cdd",
+        "6b0074d0000000001c030be1",
+        "6ad0da0d000000001303edce",
+        "6aed352b000000002b02b574",
+        "6addc1a0000000003300cdca",
+        "6ae3cb56000000001201c0af"
+      ],
+      "huaweiNaturalIds": [
+        "6aef12c8000000000b023ece",
+        "6ae5f38b000000001202d53f",
+        "6b067eeb000000002a02be1b",
+        "6affc83f00000000180393aa"
+      ],
+      "huaweiCommercialIds": [
+        "6ae00da5000000001a0207d8",
+        "6ae00d500000000003020eba",
+        "6ae00e380000000003001a20",
+        "6ae1d746000000003501d5bf"
+      ]
+    },
+    {
+      "id": "2026-W48",
+      "kind": "weekly",
+      "label": "2026 年第 48 周刊（近期活跃）",
+      "dateRange": "2026-11-15 至 2026-11-25",
+      "stats": {
+        "total": 26,
+        "naturalTotal": 15,
+        "naturalRate": 57.7,
+        "adTotal": 5,
+        "clusterCount": 7
+      },
+      "overview": "本期共收录 5 个品牌 26 篇 3C 样本，其中通过分层门槛进入自然 UGC 池的有 15 篇（占比 57.7%），商业报备与疑似软广 5 篇。各品牌中，华为样本商业度均值为 33%（自然占比 61.5%），高于 Apple 的 27% 与 OPPO 的 17%，主要受音频与新品集中报备拉高。自然讨论最集中的两条主线分别是“智能手表轻薄化、健康监测付费墙与售后争议”（7 篇自然帖、2,472 条评论）与“鸿蒙积分、国补与线下门店补贴落地差异”。",
+      "wordingCheckPassed": true,
+      "wordingIssues": [],
+      "byBrand": {
+        "huawei": {
+          "total": 13,
+          "natural": 8,
+          "naturalRate": 61.5,
+          "adCount": 4,
+          "commercialRate": 33,
+          "avgScore": 67,
+          "medianCmtRatio": 70.5
+        },
+        "apple": {
+          "total": 9,
+          "natural": 6,
+          "naturalRate": 66.7,
+          "adCount": 2,
+          "commercialRate": 27,
+          "avgScore": 73,
+          "medianCmtRatio": 26.6
+        },
+        "xiaomi": {
+          "total": 0,
+          "natural": 0,
+          "naturalRate": 0,
+          "adCount": 0,
+          "commercialRate": 0,
+          "avgScore": 0,
+          "medianCmtRatio": 0
+        },
+        "oppo": {
+          "total": 9,
+          "natural": 6,
+          "naturalRate": 66.7,
+          "adCount": 0,
+          "commercialRate": 17,
+          "avgScore": 83,
+          "medianCmtRatio": 69.6
+        },
+        "vivo": {
+          "total": 2,
+          "natural": 1,
+          "naturalRate": 50,
+          "adCount": 0,
+          "commercialRate": 29,
+          "avgScore": 71,
+          "medianCmtRatio": 1362.1
+        }
+      },
+      "sections": [
+        {
+          "id": "brand_health",
+          "title": "品牌生态与商业度",
+          "lead": "华为自然 UGC 占比 61.5%，OPPO 与 vivo 的自然讨论帖评赞比中位数更高。"
+        },
+        {
+          "id": "top_clusters",
+          "title": "本期重点消费议题",
+          "lead": "共归集出 7 个独立议题，按自然发帖数与评赞比排序，排除商业点赞干扰。"
+        },
+        {
+          "id": "rival_signals",
+          "title": "竞品自然口碑与问题",
+          "lead": "精选 6 篇竞品高真实度原帖，聚焦用户自发认可的亮点与暴露出的体验短板。"
+        },
+        {
+          "id": "huawei_review",
+          "title": "华为自然声量与商业投放对照",
+          "lead": "对照华为自然高互动样本与模板化报备样本，定位可复用的真实表达与需收紧的投放套路。"
+        }
+      ],
+      "clusters": [
+        {
+          "id": "watch_thin_health_service",
+          "title": "智能手表轻薄化、健康监测付费墙与售后争议",
+          "category": "wearable",
+          "summary": "穿戴用户一边在呼吁“更轻薄、推出超薄圆表盘”，一边在对比表盘会员费、免费情绪睡眠监测与维修报价；Apple Watch 维修费高于购机价引发售后信任讨论，儿童表市场仍受小天才社交圈制约。",
+          "brands": [
+            "huawei",
+            "apple"
+          ],
+          "totalCount": 8,
+          "naturalCount": 7,
+          "adCount": 0,
+          "medianCmtRatio": 67.8,
+          "totalComments": 2472,
+          "heatScore": 77,
+          "status": "升温",
+          "representativeNotes": [
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6affc83f00000000180393aa",
+              "title": "华为我真的沉默了",
+              "primaryBrand": "huawei",
+              "score": 90,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 237,
+              "cmtLikeRatio": 143.6,
+              "goldenQuote": "你是说 Watch Air 只有我 Watch D2 一半厚？喜欢方表的有福了，质感好好！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6affc83f00000000180393aa?xsec_token=MBeEhnZos7Ka1PoKP1MSPASLhcyBFBe7zl0gSTp43Z-Ow=&xsec_source=pc_pgy",
+              "topComment": "怼怼：华为请快出超薄圆表盘[微笑R]"
+            },
+            {
+              "noteId": "6b0149e1000000002a029036",
+              "title": "下次去医院别戴手表了好吗",
+              "primaryBrand": "apple",
+              "score": 94,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 356,
+              "cmtLikeRatio": 20.4,
+              "goldenQuote": "进核磁室忘摘手表直接狗带，血泪教训提醒大家去医院一定摘表！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0149e1000000002a029036?xsec_token=MBPaYDYhiBt2clhv53vljHer8hk8WJICZDS4bneCeiVSI=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6afae8a9000000002a02dd32",
+              "title": "天津消协三问苹果公司",
+              "primaryBrand": "apple",
+              "score": 86,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 368,
+              "cmtLikeRatio": 13.7,
+              "goldenQuote": "2209元买的 Apple Watch S10 故障，官方维修费要2309元还拒接消协约谈！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afae8a9000000002a02dd32?xsec_token=MBpeHmfI6SwWIDNM8jQ6l8cM5-cJ00e0WdAlAQfOVxHjM=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "subsidy_channel_gap",
+          "title": "鸿蒙积分、国补与线下门店补贴落地差异",
+          "category": "ecosystem",
+          "summary": "鸿蒙 1 亿台积分叠加店补与国补直接拉爆了耳机和手表的自然求购热度，但评论区反馈线上热门款已兑空且各地线下门店补贴金额口径不一致，存在导流承接机会。",
+          "brands": [
+            "huawei",
+            "apple"
+          ],
+          "totalCount": 3,
+          "naturalCount": 3,
+          "adCount": 0,
+          "medianCmtRatio": 131.2,
+          "totalComments": 4663,
+          "heatScore": 72,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6afae8a9000000002a02dd32",
+              "title": "天津消协三问苹果公司",
+              "primaryBrand": "apple",
+              "score": 86,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 368,
+              "cmtLikeRatio": 13.7,
+              "goldenQuote": "2209元买的 Apple Watch S10 故障，官方维修费要2309元还拒接消协约谈！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afae8a9000000002a02dd32?xsec_token=MBpeHmfI6SwWIDNM8jQ6l8cM5-cJ00e0WdAlAQfOVxHjM=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b064c6b0000000023010c7c",
+              "title": "华为这次真的大方，华为商城被兑空了",
+              "primaryBrand": "huawei",
+              "score": 85,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3719,
+              "cmtLikeRatio": 151.3,
+              "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "audio_seeding_vs_pain",
+          "title": "耳夹/真无线耳机：高密度商单投放与续航/翻译刚需",
+          "category": "audio",
+          "summary": "华为 FreeClip 2 热门前排呈现极高的报备商单和模板通稿密度；而自然讨论中，用户真正关心的是 AirPods AI 实时翻译、耳机两年后电池衰减维修以及耳饰/保护壳配件生态。",
+          "brands": [
+            "huawei",
+            "apple"
+          ],
+          "totalCount": 3,
+          "naturalCount": 3,
+          "adCount": 0,
+          "medianCmtRatio": 131.2,
+          "totalComments": 4461,
+          "heatScore": 72,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b067eeb000000002a02be1b",
+              "title": "华为积分➕店补➕国补，buff叠满",
+              "primaryBrand": "huawei",
+              "score": 96,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "技巧攻略",
+              "cmtNum": 576,
+              "cmtLikeRatio": 131.2,
+              "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+              "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+            },
+            {
+              "noteId": "6b064c6b0000000023010c7c",
+              "title": "华为这次真的大方，华为商城被兑空了",
+              "primaryBrand": "huawei",
+              "score": 85,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3719,
+              "cmtLikeRatio": 151.3,
+              "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6affa87200000000250109bb",
+              "title": "华为：请苹果调整iOS蓝牙配对机制",
+              "primaryBrand": "huawei",
+              "score": 83,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 166,
+              "cmtLikeRatio": 67.8,
+              "goldenQuote": "华为借欧盟 DMA 推动苹果调整蓝牙配对机制，解决 iPhone 连华为手表/耳机的体验割裂。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6affa87200000000250109bb?xsec_token=MBeEhnZos7Ka1PoKP1MSPASLcBOkR7CMtFHItWO3ZJuLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "cross_switch_ecosystem",
+          "title": "跨品牌换机、生态迁移与长期耐用度讨论",
+          "category": "ecosystem",
+          "summary": "果粉换国产最集中的顾虑仍是“微信资料迁移”与“能否流畅用三四年”。华为门店 20 分钟克隆舱迁移和小米的跨苹果双持互联均获得了高互动自然传播。",
+          "brands": [
+            "apple",
+            "huawei",
+            "oppo"
+          ],
+          "totalCount": 3,
+          "naturalCount": 3,
+          "adCount": 0,
+          "medianCmtRatio": 92.2,
+          "totalComments": 5276,
+          "heatScore": 71,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b0074d0000000001c030be1",
+              "title": "oppo现在可以像苹果一样用三四年吗？",
+              "primaryBrand": "oppo",
+              "score": 91,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 1245,
+              "cmtLikeRatio": 239.4,
+              "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+              "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+            },
+            {
+              "noteId": "6afdcc45000000002a02ef61",
+              "title": "为什么都想用我用剩下的手机啊",
+              "primaryBrand": "apple",
+              "score": 97,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 3865,
+              "cmtLikeRatio": 92.2,
+              "goldenQuote": "我用 iPhone 13 Pro 四年，妈妈还在用我高中留下来的华为 nova 4，算下来已经用了 7 年。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afdcc45000000002a02ef61?xsec_token=MB9IrIu6IBbFbu9So4yqvdDq0IUlr6SdlwOANZBjZLoYE=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6affa87200000000250109bb",
+              "title": "华为：请苹果调整iOS蓝牙配对机制",
+              "primaryBrand": "huawei",
+              "score": 83,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 166,
+              "cmtLikeRatio": 67.8,
+              "goldenQuote": "华为借欧盟 DMA 推动苹果调整蓝牙配对机制，解决 iPhone 连华为手表/耳机的体验割裂。",
+              "noteLink": "https://www.xiaohongshu.com/explore/6affa87200000000250109bb?xsec_token=MBeEhnZos7Ka1PoKP1MSPASLcBOkR7CMtFHItWO3ZJuLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "foldable_battle",
+          "title": "折叠屏主力机可用性：华为阔折叠/Mate X8 vs iPhone Duo",
+          "category": "foldable",
+          "summary": "多篇自然反馈将苹果首代折叠屏 iPhone Duo 定位为“娱乐辅助位”，吐槽单手难开、拍照别扭与发货排期长；华为 Pura X Max 阔折叠凭借单手开合、日常细节和成熟适配承接了明显的果粉换机需求。",
+          "brands": [
+            "huawei",
+            "apple"
+          ],
+          "totalCount": 6,
+          "naturalCount": 2,
+          "adCount": 4,
+          "medianCmtRatio": 79,
+          "totalComments": 58740,
+          "heatScore": 68,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b064c6b0000000023010c7c",
+              "title": "华为这次真的大方，华为商城被兑空了",
+              "primaryBrand": "huawei",
+              "score": 85,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "痛点吐槽",
+              "cmtNum": 3719,
+              "cmtLikeRatio": 151.3,
+              "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b02b5470000000024032039",
+              "title": "商场里iPhone Duo的备忘录哈哈哈哈哈哈哈哈",
+              "primaryBrand": "apple",
+              "score": 71,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 1157,
+              "cmtLikeRatio": 6.7,
+              "goldenQuote": "商场里iPhone Duo的备忘录哈哈哈哈哈哈哈哈",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b02b5470000000024032039?xsec_token=QBzV1ZQIstcWcofluUwdV7wlDkCqFytN5GcOz8CWo-EuM=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b065dcd000000002a01ef94",
+              "title": "折痕史诗级削弱，折叠屏迎来大平整时代？",
+              "primaryBrand": "huawei",
+              "score": 41,
+              "verdict": "soft_ad",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 485,
+              "cmtLikeRatio": 2.7,
+              "goldenQuote": "折痕史诗级削弱，折叠屏迎来大平整时代？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b065dcd000000002a01ef94?xsec_token=MBSnjROXonW8qn0XIqVnPyeQkklcEBUI2L9R2lO-x48J8=&xsec_source=pc_pgy",
+              "topComment": ""
+            },
+            {
+              "noteId": "6b0009bc000000002a00c8ef",
+              "title": "折叠屏二选一⚡你站华为还是苹果？",
+              "primaryBrand": "huawei",
+              "score": 28,
+              "verdict": "official_ad",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 40,
+              "cmtLikeRatio": 29.2,
+              "goldenQuote": "折叠屏二选一⚡你站华为还是苹果？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0009bc000000002a00c8ef?xsec_token=QBYPRKlbC0q4po1d4UWH5CTG05ii6fqIKpouoaz-BMy2E=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "camera_ai_backlash",
+          "title": "手机影像过度 AI 算法反感与原生色彩偏好",
+          "category": "phone",
+          "summary": "真实用户在评论区集中吐槽部分机型的相机自动 AI 优化过重（甚至分享“拍完 5 秒清后台躲避优化”的土办法）；相比参数宣传，用户更关注 6 秒实况、直出调色和自然肤质还原。",
+          "brands": [
+            "oppo",
+            "apple",
+            "huawei"
+          ],
+          "totalCount": 2,
+          "naturalCount": 2,
+          "adCount": 0,
+          "medianCmtRatio": 121.1,
+          "totalComments": 1408,
+          "heatScore": 63,
+          "status": "持续",
+          "representativeNotes": [
+            {
+              "noteId": "6b0074d0000000001c030be1",
+              "title": "oppo现在可以像苹果一样用三四年吗？",
+              "primaryBrand": "oppo",
+              "score": 91,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "换机对比",
+              "cmtNum": 1245,
+              "cmtLikeRatio": 239.4,
+              "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+              "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+              "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+            },
+            {
+              "noteId": "6afed391000000001b01ce68",
+              "title": "大三学生用手机拍的短片入围金鸡了",
+              "primaryBrand": "oppo",
+              "score": 90,
+              "verdict": "authentic_ugc",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 163,
+              "cmtLikeRatio": 2.8,
+              "goldenQuote": "全片由 OPPO Find X9 Pro 在重庆古镇拍摄，入围华为金鸡手机电影计划，感谢两边的认可！",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afed391000000001b01ce68?xsec_token=MBBnIGOh1JRcF7yLWloftv5OLGICIxxmT6lBB9yPbHHAU=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        },
+        {
+          "id": "screen_eye_comfort",
+          "title": "屏幕低频调光护眼与日常微功能体验",
+          "category": "phone",
+          "summary": "从华为换至 iPhone 17 标准版后的屏幕眼部不适帖引发千条共鸣；同时，节假日闹钟、截图转发即删、免费手机办公套件等细分日常功能比宏观硬件参数更能打动普通用户。",
+          "brands": [
+            "apple"
+          ],
+          "totalCount": 1,
+          "naturalCount": 0,
+          "adCount": 1,
+          "medianCmtRatio": 26.6,
+          "totalComments": 11845,
+          "heatScore": 30,
+          "status": "新出现",
+          "representativeNotes": [
+            {
+              "noteId": "6afed007000000002b033e08",
+              "title": "iPhone的键盘那么小，为什么你总能按对?",
+              "primaryBrand": "apple",
+              "score": 44,
+              "verdict": "soft_ad",
+              "noteFormLabel": "开箱种草",
+              "cmtNum": 11845,
+              "cmtLikeRatio": 26.6,
+              "goldenQuote": "iPhone 的键盘那么小，为什么你总能按对？（1.18万条激烈讨论）",
+              "noteLink": "https://www.xiaohongshu.com/explore/6afed007000000002b033e08?xsec_token=MBBnIGOh1JRcF7yLWloftv5CV764gi4qJG5x-OJcN4tEs=&xsec_source=pc_pgy",
+              "topComment": ""
+            }
+          ]
+        }
+      ],
+      "rivalNoteIds": [
+        "6afaff69000000002b007cdd",
+        "6b0074d0000000001c030be1",
+        "6afd86e6000000002a03908f",
+        "6afdcc45000000002a02ef61",
+        "6b0149e1000000002a029036",
+        "6afae8a9000000002a02dd32"
+      ],
+      "huaweiNaturalIds": [
+        "6b067eeb000000002a02be1b",
+        "6affc83f00000000180393aa",
+        "6b064c6b0000000023010c7c",
+        "6afcf47800000000090234ef"
+      ],
+      "huaweiCommercialIds": [
+        "6af7d19d000000002a02d6be",
+        "6af9c10a00000000180391e1",
+        "6b0009bc000000002a00c8ef",
+        "6b065dcd000000002a01ef94"
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "id": "foldable_battle",
+      "title": "折叠屏主力机可用性：华为阔折叠/Mate X8 vs iPhone Duo",
+      "category": "foldable",
+      "summary": "多篇自然反馈将苹果首代折叠屏 iPhone Duo 定位为“娱乐辅助位”，吐槽单手难开、拍照别扭与发货排期长；华为 Pura X Max 阔折叠凭借单手开合、日常细节和成熟适配承接了明显的果粉换机需求。",
+      "brands": [
+        "huawei",
+        "apple",
+        "xiaomi"
+      ],
+      "totalCount": 27,
+      "naturalCount": 14,
+      "adCount": 10,
+      "medianCmtRatio": 40,
+      "totalComments": 78398,
+      "heatScore": 93,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6aef12c8000000000b023ece",
+          "title": "都2027了 谁还买华为啊！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 281,
+          "cmtLikeRatio": 134.4,
+          "goldenQuote": "苹果在商圈疯狂转圈圈忍不了！华为店里的换机克隆舱20分钟就把微信资料全导过来了！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aef12c8000000000b023ece?xsec_token=MBqql8T7Zrn3SocQ03PBhKLQwexIafWR6GiHDdHZs0W-U=&xsec_source=pc_pgy",
+          "topComment": "小陈很嗨皮：好用吗？我也想果转华为。怕会卡什么的还在纠结[笑哭R]"
+        },
+        {
+          "noteId": "6ae5f38b000000001202d53f",
+          "title": "太爱我的阔折叠啦！！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 134,
+          "cmtLikeRatio": 17,
+          "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+          "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+        },
+        {
+          "noteId": "6ae3cb56000000001201c0af",
+          "title": "iPhone Duo.你让我怎么拍照！",
+          "primaryBrand": "apple",
+          "score": 83,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 3725,
+          "cmtLikeRatio": 8.8,
+          "goldenQuote": "iPhone Duo，你让我怎么拍照！（241万曝光，3725条真实吐槽）",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae3cb56000000001201c0af?xsec_token=MB0K6DySNRheCuv_nbzxeJIKI9b2dXBOcOC7Z3aqx4HFg=&xsec_source=pc_pgy",
+          "topComment": "风继续吹：这不是挺好看吗"
+        },
+        {
+          "noteId": "6aed4fd00000000009003854",
+          "title": "IPHONE DUO从一开始就是一个辅助位",
+          "primaryBrand": "apple",
+          "score": 89,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 258,
+          "cmtLikeRatio": 15,
+          "goldenQuote": "iPhone Duo 从一开始就是一个辅助位：内屏不能弄脏否则显廉价，适合苹果全家桶当娱乐机。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aed4fd00000000009003854?xsec_token=MB-yg69qMkGHl0SLuw5k_PImeseUF-UivXeuP3WElgeeQ=&xsec_source=pc_pgy",
+          "topComment": ""
+        }
+      ]
+    },
+    {
+      "id": "watch_thin_health_service",
+      "title": "智能手表轻薄化、健康监测付费墙与售后争议",
+      "category": "wearable",
+      "summary": "穿戴用户一边在呼吁“更轻薄、推出超薄圆表盘”，一边在对比表盘会员费、免费情绪睡眠监测与维修报价；Apple Watch 维修费高于购机价引发售后信任讨论，儿童表市场仍受小天才社交圈制约。",
+      "brands": [
+        "huawei",
+        "apple",
+        "xiaomi",
+        "oppo"
+      ],
+      "totalCount": 24,
+      "naturalCount": 14,
+      "adCount": 8,
+      "medianCmtRatio": 56,
+      "totalComments": 14904,
+      "heatScore": 92,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6ae5f38b000000001202d53f",
+          "title": "太爱我的阔折叠啦！！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 134,
+          "cmtLikeRatio": 17,
+          "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+          "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+        },
+        {
+          "noteId": "6b067eeb000000002a02be1b",
+          "title": "华为积分➕店补➕国补，buff叠满",
+          "primaryBrand": "huawei",
+          "score": 96,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "技巧攻略",
+          "cmtNum": 576,
+          "cmtLikeRatio": 131.2,
+          "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+          "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+        },
+        {
+          "noteId": "6addc1a0000000003300cdca",
+          "title": "后悔买苹果S12了",
+          "primaryBrand": "apple",
+          "score": 96,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 420,
+          "cmtLikeRatio": 14.7,
+          "goldenQuote": "后悔买苹果S12了！表盘还要开会员、血压测不了，怀念之前华为GT5的情绪健康助手和睡眠监测！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6addc1a0000000003300cdca?xsec_token=MBhiGk02qUxc2cOoDnomBEdAYgkAbLjWhDtqSRzoP0Xyw=&xsec_source=pc_pgy",
+          "topComment": "没有榴莲吗：可以换其他的软件啊 我用的amood 有很多免费的图案 app也没那么多弯弯绕绕"
+        },
+        {
+          "noteId": "6affc83f00000000180393aa",
+          "title": "华为我真的沉默了",
+          "primaryBrand": "huawei",
+          "score": 90,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 237,
+          "cmtLikeRatio": 143.6,
+          "goldenQuote": "你是说 Watch Air 只有我 Watch D2 一半厚？喜欢方表的有福了，质感好好！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6affc83f00000000180393aa?xsec_token=MBeEhnZos7Ka1PoKP1MSPASLhcyBFBe7zl0gSTp43Z-Ow=&xsec_source=pc_pgy",
+          "topComment": "怼怼：华为请快出超薄圆表盘[微笑R]"
+        }
+      ]
+    },
+    {
+      "id": "cross_switch_ecosystem",
+      "title": "跨品牌换机、生态迁移与长期耐用度讨论",
+      "category": "ecosystem",
+      "summary": "果粉换国产最集中的顾虑仍是“微信资料迁移”与“能否流畅用三四年”。华为门店 20 分钟克隆舱迁移和小米的跨苹果双持互联均获得了高互动自然传播。",
+      "brands": [
+        "huawei",
+        "apple",
+        "oppo",
+        "xiaomi"
+      ],
+      "totalCount": 10,
+      "naturalCount": 10,
+      "adCount": 0,
+      "medianCmtRatio": 40,
+      "totalComments": 13395,
+      "heatScore": 82,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6aef12c8000000000b023ece",
+          "title": "都2027了 谁还买华为啊！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 281,
+          "cmtLikeRatio": 134.4,
+          "goldenQuote": "苹果在商圈疯狂转圈圈忍不了！华为店里的换机克隆舱20分钟就把微信资料全导过来了！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aef12c8000000000b023ece?xsec_token=MBqql8T7Zrn3SocQ03PBhKLQwexIafWR6GiHDdHZs0W-U=&xsec_source=pc_pgy",
+          "topComment": "小陈很嗨皮：好用吗？我也想果转华为。怕会卡什么的还在纠结[笑哭R]"
+        },
+        {
+          "noteId": "6ae5f38b000000001202d53f",
+          "title": "太爱我的阔折叠啦！！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 134,
+          "cmtLikeRatio": 17,
+          "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+          "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+        },
+        {
+          "noteId": "6b0074d0000000001c030be1",
+          "title": "oppo现在可以像苹果一样用三四年吗？",
+          "primaryBrand": "oppo",
+          "score": 91,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 1245,
+          "cmtLikeRatio": 239.4,
+          "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+          "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+        },
+        {
+          "noteId": "6adf03a9000000001802d527",
+          "title": "谁说新时代没有QQ关联",
+          "primaryBrand": "xiaomi",
+          "score": 84,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 3488,
+          "cmtLikeRatio": 2.5,
+          "goldenQuote": "谁说新时代没有QQ关联（小米+苹果双持互联狂揽13.7万赞、6万收藏）。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6adf03a9000000001802d527?xsec_token=MBI5F7gdYGpA579c3UaRrJey4xw2_X63kT04vhEuO3PNI=&xsec_source=pc_pgy",
+          "topComment": "momos60：看到大家都是想着工作和亲人我好欣慰，真的0个人关心男的爱上哪上哪（仅代表我个人看法）"
+        }
+      ]
+    },
+    {
+      "id": "audio_seeding_vs_pain",
+      "title": "耳夹/真无线耳机：高密度商单投放与续航/翻译刚需",
+      "category": "audio",
+      "summary": "华为 FreeClip 2 热门前排呈现极高的报备商单和模板通稿密度；而自然讨论中，用户真正关心的是 AirPods AI 实时翻译、耳机两年后电池衰减维修以及耳饰/保护壳配件生态。",
+      "brands": [
+        "huawei",
+        "apple",
+        "xiaomi"
+      ],
+      "totalCount": 26,
+      "naturalCount": 9,
+      "adCount": 17,
+      "medianCmtRatio": 15,
+      "totalComments": 13898,
+      "heatScore": 75,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6b067eeb000000002a02be1b",
+          "title": "华为积分➕店补➕国补，buff叠满",
+          "primaryBrand": "huawei",
+          "score": 96,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "技巧攻略",
+          "cmtNum": 576,
+          "cmtLikeRatio": 131.2,
+          "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+          "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+        },
+        {
+          "noteId": "6aeca21d000000000303b60e",
+          "title": "「Demo｜AirPods新玩法」",
+          "primaryBrand": "apple",
+          "score": 90,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "技巧攻略",
+          "cmtNum": 1734,
+          "cmtLikeRatio": 10.9,
+          "goldenQuote": "竟然可以调用 AirPods 里的陀螺仪和表面触控来实现鼠标的效果！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aeca21d000000000303b60e?xsec_token=MBrdg9nxbIOnZEGCLq1CnsNtXCkr2qeIwo2uFtAjOw-Ug=&xsec_source=pc_pgy",
+          "topComment": ""
+        },
+        {
+          "noteId": "6aed4fd00000000009003854",
+          "title": "IPHONE DUO从一开始就是一个辅助位",
+          "primaryBrand": "apple",
+          "score": 89,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 258,
+          "cmtLikeRatio": 15,
+          "goldenQuote": "iPhone Duo 从一开始就是一个辅助位：内屏不能弄脏否则显廉价，适合苹果全家桶当娱乐机。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aed4fd00000000009003854?xsec_token=MB-yg69qMkGHl0SLuw5k_PImeseUF-UivXeuP3WElgeeQ=&xsec_source=pc_pgy",
+          "topComment": ""
+        },
+        {
+          "noteId": "6b064c6b0000000023010c7c",
+          "title": "华为这次真的大方，华为商城被兑空了",
+          "primaryBrand": "huawei",
+          "score": 85,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 3719,
+          "cmtLikeRatio": 151.3,
+          "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+          "topComment": ""
+        }
+      ]
+    },
+    {
+      "id": "subsidy_channel_gap",
+      "title": "鸿蒙积分、国补与线下门店补贴落地差异",
+      "category": "ecosystem",
+      "summary": "鸿蒙 1 亿台积分叠加店补与国补直接拉爆了耳机和手表的自然求购热度，但评论区反馈线上热门款已兑空且各地线下门店补贴金额口径不一致，存在导流承接机会。",
+      "brands": [
+        "huawei",
+        "apple",
+        "xiaomi"
+      ],
+      "totalCount": 10,
+      "naturalCount": 3,
+      "adCount": 7,
+      "medianCmtRatio": 131.2,
+      "totalComments": 6332,
+      "heatScore": 73,
+      "status": "持续",
+      "representativeNotes": [
+        {
+          "noteId": "6b067eeb000000002a02be1b",
+          "title": "华为积分➕店补➕国补，buff叠满",
+          "primaryBrand": "huawei",
+          "score": 96,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "技巧攻略",
+          "cmtNum": 576,
+          "cmtLikeRatio": 131.2,
+          "goldenQuote": "FreeClip 2 实付653.9元、GT7 粉色实付766.36元，积分+店补+国补 buff 叠满！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b067eeb000000002a02be1b?xsec_token=MBSnjROXonW8qn0XIqVnPyeYSkpWPSTeK15dMgDon2WMY=&xsec_source=pc_pgy",
+          "topComment": "🍯铃儿不铛铛🐾：感谢大家的关注，[飞吻R]第一个快20w浏览量的贴，属实是吓到了。\n本意是分享，实在太多太多人私信询问，所以我刚刚给门店电话，要到了当时接待我的小哥v。@豌豆 大家有需要可以联系他。 [笑哭R]"
+        },
+        {
+          "noteId": "6afae8a9000000002a02dd32",
+          "title": "天津消协三问苹果公司",
+          "primaryBrand": "apple",
+          "score": 86,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 368,
+          "cmtLikeRatio": 13.7,
+          "goldenQuote": "2209元买的 Apple Watch S10 故障，官方维修费要2309元还拒接消协约谈！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6afae8a9000000002a02dd32?xsec_token=MBpeHmfI6SwWIDNM8jQ6l8cM5-cJ00e0WdAlAQfOVxHjM=&xsec_source=pc_pgy",
+          "topComment": ""
+        },
+        {
+          "noteId": "6b064c6b0000000023010c7c",
+          "title": "华为这次真的大方，华为商城被兑空了",
+          "primaryBrand": "huawei",
+          "score": 85,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 3719,
+          "cmtLikeRatio": 151.3,
+          "goldenQuote": "鸿蒙突破1亿台发最高883元积分，但 Pura X View 和 FreeClip 2 已被兑到缺货！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b064c6b0000000023010c7c?xsec_token=MBYhZIDPmqYmMa3UovrFxVrnMOVO2zgjkjGar2azUWDLw=&xsec_source=pc_pgy",
+          "topComment": ""
+        },
+        {
+          "noteId": "6aca1b3a000000000a021eca",
+          "title": "电话手表怎么选✨价格梯队整理好啦",
+          "primaryBrand": "huawei",
+          "score": 42,
+          "verdict": "soft_ad",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 29,
+          "cmtLikeRatio": 5.4,
+          "goldenQuote": "大牌梯队：Apple、华为，预算充足功能全面。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aca1b3a000000000a021eca?xsec_token=MBcgqV2gKNlW1hfbwbbMNyqRZjWY7CN2wNNkJ4AI0kFUU=&xsec_source=pc_pgy",
+          "topComment": ""
+        }
+      ]
+    },
+    {
+      "id": "camera_ai_backlash",
+      "title": "手机影像过度 AI 算法反感与原生色彩偏好",
+      "category": "phone",
+      "summary": "真实用户在评论区集中吐槽部分机型的相机自动 AI 优化过重（甚至分享“拍完 5 秒清后台躲避优化”的土办法）；相比参数宣传，用户更关注 6 秒实况、直出调色和自然肤质还原。",
+      "brands": [
+        "huawei",
+        "apple",
+        "vivo",
+        "oppo",
+        "xiaomi"
+      ],
+      "totalCount": 17,
+      "naturalCount": 5,
+      "adCount": 9,
+      "medianCmtRatio": 31.7,
+      "totalComments": 32653,
+      "heatScore": 70,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6ae5f38b000000001202d53f",
+          "title": "太爱我的阔折叠啦！！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 134,
+          "cmtLikeRatio": 17,
+          "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+          "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+        },
+        {
+          "noteId": "6aed352b000000002b02b574",
+          "title": "vivo相机，没什么事的话你别自动ai了呗",
+          "primaryBrand": "vivo",
+          "score": 95,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "痛点吐槽",
+          "cmtNum": 526,
+          "cmtLikeRatio": 31.7,
+          "goldenQuote": "vivo 相机，没什么事的话你别自动 AI 了呗！真人一股 AI 感，怎么关闭自动优化呀？",
+          "noteLink": "https://www.xiaohongshu.com/explore/6aed352b000000002b02b574?xsec_token=MB-yg69qMkGHl0SLuw5k_PIrqlf-5UE0ah7y-2ZZPb5F4=&xsec_source=pc_pgy",
+          "topComment": "好想出去玩^^：别逗我笑了，vivo。就算要 AI ，也来点真实的吧。这个月亮是什么意思[捂脸R]"
+        },
+        {
+          "noteId": "6b0074d0000000001c030be1",
+          "title": "oppo现在可以像苹果一样用三四年吗？",
+          "primaryBrand": "oppo",
+          "score": 91,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 1245,
+          "cmtLikeRatio": 239.4,
+          "goldenQuote": "实况居然是 6 秒的苹果都没有，就是纠结国产现在能不能像苹果一样耐用三四年？",
+          "noteLink": "https://www.xiaohongshu.com/explore/6b0074d0000000001c030be1?xsec_token=MBDrPLXBrZZi-DvpQL_s1HiBM1zNQjTx0xwwYEaVwlgNk=&xsec_source=pc_pgy",
+          "topComment": "小可乐：rone9来了，512G，今年开始卡了，上班回点东西都着急，换了苹果的17pro"
+        },
+        {
+          "noteId": "6afed391000000001b01ce68",
+          "title": "大三学生用手机拍的短片入围金鸡了",
+          "primaryBrand": "oppo",
+          "score": 90,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "开箱种草",
+          "cmtNum": 163,
+          "cmtLikeRatio": 2.8,
+          "goldenQuote": "全片由 OPPO Find X9 Pro 在重庆古镇拍摄，入围华为金鸡手机电影计划，感谢两边的认可！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6afed391000000001b01ce68?xsec_token=MBBnIGOh1JRcF7yLWloftv5OLGICIxxmT6lBB9yPbHHAU=&xsec_source=pc_pgy",
+          "topComment": ""
+        }
+      ]
+    },
+    {
+      "id": "screen_eye_comfort",
+      "title": "屏幕低频调光护眼与日常微功能体验",
+      "category": "phone",
+      "summary": "从华为换至 iPhone 17 标准版后的屏幕眼部不适帖引发千条共鸣；同时，节假日闹钟、截图转发即删、免费手机办公套件等细分日常功能比宏观硬件参数更能打动普通用户。",
+      "brands": [
+        "apple",
+        "huawei",
+        "xiaomi",
+        "vivo"
+      ],
+      "totalCount": 7,
+      "naturalCount": 5,
+      "adCount": 1,
+      "medianCmtRatio": 17,
+      "totalComments": 14237,
+      "heatScore": 65,
+      "status": "升温",
+      "representativeNotes": [
+        {
+          "noteId": "6ad0da0d000000001303edce",
+          "title": "用苹果一个月真的快瞎了🆘",
+          "primaryBrand": "apple",
+          "score": 100,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 1064,
+          "cmtLikeRatio": 23.7,
+          "goldenQuote": "大学用了四年华为一点事都没有，一个月前换了苹果17标准版，眼睛又干又涩快瞎了🆘",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ad0da0d000000001303edce?xsec_token=MBiA5rCWTZ99YwrCzSLqPbtmqVW6QiA_svy3TFg74h_Yc=&xsec_source=pc_pgy",
+          "topComment": "摸鱼划水：苹果的OLED是有名的低频调光瞎眼屏，唯一的解决办法就是换手机，贴膜设置里改白点值什么的都没用。"
+        },
+        {
+          "noteId": "6ae5f38b000000001202d53f",
+          "title": "太爱我的阔折叠啦！！",
+          "primaryBrand": "huawei",
+          "score": 98,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 134,
+          "cmtLikeRatio": 17,
+          "goldenQuote": "以前用苹果像傻瓜机！华为节假日闹钟、关机键下滑菜单、小艺发光修图、截图转发即删太惊艳！",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae5f38b000000001202d53f?xsec_token=MBAquAYFhoLcsMsZlaRRdgL6HQbUNhJUhp6Q7Sw24L5Uw=&xsec_source=pc_pgy",
+          "topComment": "BBB_哒饼饼：#EVENSHOW带支架防摔手机壳"
+        },
+        {
+          "noteId": "6ae95a4a0000000003016575",
+          "title": "小米今年最好玩的新品，只卖99元",
+          "primaryBrand": "xiaomi",
+          "score": 86,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "开箱种草",
+          "cmtNum": 194,
+          "cmtLikeRatio": 8.5,
+          "goldenQuote": "小米今年最好玩的新品不是手机，而是被极客改成 AI 编程语音手柄的99元遥控器。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6ae95a4a0000000003016575?xsec_token=MBr1JDRAHOoZVwToStTyB0BSViUn2psKWpf3r8hx43Zmc=&xsec_source=pc_pgy",
+          "topComment": ""
+        },
+        {
+          "noteId": "6af1afbf000000003502642b",
+          "title": "华华，是朕来迟了了（十年果粉转华为）",
+          "primaryBrand": "huawei",
+          "score": 79,
+          "verdict": "authentic_ugc",
+          "noteFormLabel": "换机对比",
+          "cmtNum": 779,
+          "cmtLikeRatio": 63,
+          "goldenQuote": "在闺蜜发给我第一张 Pura X Max 后立刻去直营店，阔折叠截图既高效又暗戳戳显审美。",
+          "noteLink": "https://www.xiaohongshu.com/explore/6af1afbf000000003502642b?xsec_token=MB4NLcji-yWkTYyaa0VW0k_Pl7l-KTuZHzG84LN2xqnsI=&xsec_source=pc_pgy",
+          "topComment": ""
+        }
+      ]
+    }
+  ]
+}

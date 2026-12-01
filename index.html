@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>小红书 3C 社媒口碑监测</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./vendor/echarts.min.js"></script>
+</head>
+<body data-theme="light">
+  <header class="topbar glass">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <b>3C 社媒口碑监测</b>
+        <small id="subtitle">加载中…</small>
+      </div>
+    </div>
+
+    <div class="seg" id="brandSeg" role="tablist" aria-label="品牌筛选"></div>
+    <div class="pills" id="catPills"></div>
+
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="搜索机型、关键词或评论…" autocomplete="off" />
+    </div>
+
+    <div class="tb-actions">
+      <button id="btnBrief" class="primary-btn" title="汇总当前筛选样本并导出 Markdown 简报">导出洞察简报</button>
+      <label class="icon-btn file-btn" title="导入自定义 JSON 笔记并按五轴模型在线评分">
+        ↥
+        <input id="fileImport" type="file" accept=".json" hidden />
+      </label>
+      <button id="btnTheme" class="icon-btn" title="切换浅色 / 深色">☾</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <aside class="sidebar glass">
+      <section class="purity-box">
+        <div class="sec-head">
+          <h3>真实度筛选</h3>
+          <span id="purityBadge" class="score-pill high">≥ 70 分</span>
+        </div>
+        <p class="hint" id="purityHint">按内容形态五轴加权 + 噪声封顶 + 账号量级门槛过滤</p>
+        <input id="puritySlider" class="purity-slider" type="range" min="0" max="95" step="5" value="70" />
+        <div class="slider-ticks">
+          <span>0</span>
+          <span>45</span>
+          <span>70</span>
+          <span>85+</span>
+        </div>
+        <div class="preset-row" id="purityPresets">
+          <button data-val="0">全部</button>
+          <button data-val="45">过滤硬广</button>
+          <button data-val="70" class="on">推荐 (70+)</button>
+          <button data-val="85">高真实 (85+)</button>
+        </div>
+        <div class="filter-impact" id="filterImpact"></div>
+      </section>
+
+      <section>
+        <h3>内容类型 <small>勾选展示</small></h3>
+        <div class="check-list" id="verdictList"></div>
+      </section>
+
+      <section>
+        <h3>笔记形态 <small>差异化权重</small></h3>
+        <div class="chip-grid" id="formChips"></div>
+      </section>
+
+      <section>
+        <h3>换机与双持</h3>
+        <div class="chip-grid" id="switchChips"></div>
+      </section>
+
+      <section>
+        <h3>情感倾向与账号量级</h3>
+        <div class="chip-grid" id="sentimentChips"></div>
+        <div class="chip-grid mt8" id="tierChips"></div>
+      </section>
+
+      <section class="mini-note">
+        <label class="row-sw">
+          <span>仅看含评论笔记</span>
+          <span class="switch"><input type="checkbox" id="onlyComments" /><i></i></span>
+        </label>
+        <label class="row-sw">
+          <span>仅看 AI 已标注</span>
+          <span class="switch"><input type="checkbox" id="onlyAi" /><i></i></span>
+        </label>
+        <button id="btnResetFilters" class="link-btn">重置筛选</button>
+      </section>
+    </aside>
+
+    <main class="main">
+      <div class="kpis" id="kpiGrid">
+        <div class="kpi glass"><small>当前筛选笔记</small><b id="kpiTotal">–</b><em id="kpiTotalSub"></em></div>
+        <div class="kpi glass"><small>自然 UGC 占比</small><b id="kpiAuth">–</b><em id="kpiAuthSub"></em></div>
+        <div class="kpi glass"><small>广告与软广数</small><b id="kpiAds">–</b><em id="kpiAdsSub"></em></div>
+        <div class="kpi glass"><small>聚合消费议题</small><b id="kpiClusters">–</b><em id="kpiClustersSub"></em></div>
+      </div>
+
+      <div class="nav-bar">
+        <div class="tabs" id="mainTabs">
+          <button data-tab="edition" class="on">周期简报</button>
+          <button data-tab="apple">苹果人群与 Tag</button>
+          <button data-tab="wash">总览</button>
+          <button data-tab="feed">笔记列表</button>
+          <button data-tab="compare">品牌对比</button>
+          <button data-tab="macro">搜索趋势</button>
+        </div>
+        <div class="sort-bar" id="sortBar" hidden>
+          <label>排序</label>
+          <select id="sortSelect">
+            <option value="discussion">讨论热度优先</option>
+            <option value="purity">真实度最高</option>
+            <option value="cmt">评论数最多</option>
+            <option value="like">点赞数最多</option>
+            <option value="time">最新发布</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Tab 1 (Default): 周报 / 月报 周期简报 -->
+      <section class="tab-view" id="view-edition">
+        <div class="edition-head glass">
+          <div>
+            <div class="ed-meta">
+              <div class="seg" id="editionSeg"></div>
+              <span id="editionDateRange" class="ed-date"></span>
+              <span id="editionWordingBadge" class="tag model"></span>
+            </div>
+            <h2 id="editionTitle">3C 社媒口碑周期简报</h2>
+            <p id="editionOverview" class="ed-overview"></p>
+          </div>
+          <div class="hero-btns">
+            <button id="btnCopyEdition" class="primary-btn">复制本期简报</button>
+            <button id="btnToggleScoringSpec" class="ghost-btn">查看评分规则</button>
+          </div>
+        </div>
+
+        <div id="scoringSpecCard" class="card glass mt14" hidden>
+          <div class="card-head">
+            <h4>评分权重矩阵与分层门槛说明</h4>
+            <small>每类内容按 5 个独立 0–10 整数轴加权（行权重和=10），并叠加噪声硬封顶与账号分层门槛</small>
+          </div>
+          <div class="spec-grid">
+            <table class="data-table">
+              <thead>
+                <tr><th>笔记形态</th><th>真实素人度</th><th>非广告纯度</th><th>体验细节</th><th>评论讨论度</th><th>参考价值</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><b>换机对比</b></td><td>2</td><td>2</td><td><b>3</b></td><td>1</td><td>2</td></tr>
+                <tr><td><b>痛点吐槽</b></td><td>2</td><td>2</td><td><b>3</b></td><td>2</td><td>1</td></tr>
+                <tr><td><b>求问讨论</b></td><td>2</td><td>2</td><td>0</td><td><b>4</b></td><td>2</td></tr>
+                <tr><td><b>技巧攻略</b></td><td>1</td><td><b>3</b></td><td>2</td><td>2</td><td>2</td></tr>
+                <tr><td><b>开箱种草</b></td><td>2</td><td><b>4</b></td><td>2</td><td>1</td><td>1</td></tr>
+              </tbody>
+            </table>
+            <div class="spec-rules">
+              <h5>账号分层入池门槛</h5>
+              <ul>
+                <li>素人 (&lt;5k 粉)：≥ <b>68 分</b>进入自然 UGC 池</li>
+                <li>KOC (5k–5w 粉)：≥ <b>74 分</b>进入自然 UGC 池</li>
+                <li>腰部 (5w–30w 粉)：≥ <b>80 分</b>进入自然 UGC 池</li>
+                <li>头部 (30w+ 粉) / 门店顾问号：≥ <b>84 分</b></li>
+              </ul>
+              <h5 class="mt8">噪声硬封顶规则</h5>
+              <ul>
+                <li>蒲公英官方报备广告：总分封顶 <b>≤ 28</b></li>
+                <li>统一活动模板 / 复读 Slogan：总分封顶 <b>≤ 32</b></li>
+                <li>纯堆砌 ≥6 个标签且无实质正文：总分封顶 <b>≤ 44</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>一、品牌生态与商业度</h4>
+            <small id="secLeadBrand"></small>
+          </div>
+          <div id="editionBrandTable"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>二、本期重点消费议题（按自然帖数与评赞比聚合）</h4>
+            <small id="secLeadClusters"></small>
+          </div>
+          <div id="clustersList" class="clusters-list"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>三、竞品自然口碑与问题</h4>
+            <small id="secLeadRivals"></small>
+          </div>
+          <div id="editionRivalsGrid" class="wash-grid"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>四、华为自然声量与商业投放对照</h4>
+            <small id="secLeadHuawei"></small>
+          </div>
+          <div id="editionMirrorGrid" class="mirror-grid"></div>
+        </div>
+      </section>
+
+      <!-- Tab: 苹果人群与 Tag -->
+      <section class="tab-view" id="view-apple" hidden>
+        <div class="edition-head glass">
+          <div>
+            <h2>苹果用户内容偏好与 Tag 触达分析</h2>
+            <p id="appleOverviewDesc" class="ed-overview">基于站内 Apple 相关热门笔记与蒲公英核心词画像，分析苹果用户高频互动的内容类型、高绩效 Tag 分布及小红书精准推流机制，为华为 UGC 选词与配 Tag 提供依据。</p>
+          </div>
+          <div class="hero-btns">
+            <button id="btnCopyAppleGuide" class="primary-btn">复制 Tag 策略简报</button>
+            <button id="btnViewAppleFeed" class="ghost-btn">查看全部苹果样本</button>
+          </div>
+        </div>
+
+        <div class="apple-kpi-row mt14" id="appleKpiRow"></div>
+
+        <div class="chart-grid-2 mt14">
+          <div class="card glass">
+            <div class="card-head">
+              <h4>苹果用户偏好内容类型表现</h4>
+              <small>对比各类内容的收藏/点赞比（干货价值）与平均评论量</small>
+            </div>
+            <div id="chartAppleArch" class="chart-box"></div>
+          </div>
+          <div class="card glass">
+            <div class="card-head">
+              <h4>高绩效 Tag 排行（按当前分类）</h4>
+              <div class="pills" id="appleChartMetricPills">
+                <button data-ametric="reachScore" class="on">综合指数</button>
+                <button data-ametric="avgFav">均收藏</button>
+                <button data-ametric="avgRead">均阅读</button>
+                <button data-ametric="favLikeRatio">藏赞比</button>
+              </div>
+            </div>
+            <div id="chartAppleTags" class="chart-box"></div>
+          </div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>一、苹果用户爱看什么：6 类内容结构与切入角度</h4>
+            <small>统计各内容类型的样本量、自然占比、收藏/评论效率及对应高赞原帖</small>
+          </div>
+          <div id="appleArchGrid" class="apple-arch-grid"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>二、高绩效 Tag 明细与原帖溯源</h4>
+            <div class="apple-filter-row">
+              <div class="pills" id="appleTagCatPills"></div>
+              <select id="appleTagSort" class="mini-select" aria-label="Tag 排序">
+                <option value="reachScore">按综合指数</option>
+                <option value="count">按出现频次</option>
+                <option value="avgRead">按均阅读</option>
+                <option value="avgFav">按均收藏</option>
+                <option value="avgCmt">按均评论</option>
+                <option value="favLikeRatio">按藏赞比</option>
+                <option value="cmtLikeRatio">按评赞比</option>
+              </select>
+            </div>
+          </div>
+          <div class="apple-tag-layout">
+            <div class="apple-table-wrap" id="appleTagTable"></div>
+            <div class="apple-sample-panel" id="appleTagSamples"></div>
+          </div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>三、华为 UGC 触达苹果用户：可直接复用的 Tag 组合</h4>
+            <small>按 3–5 个精准标签原则组合（核心词 + 场景/痛点词 + 社区词），点击按钮可一键复制</small>
+          </div>
+          <div id="appleComboGrid" class="apple-combo-grid"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>四、小红书如何把帖子精准推给苹果用户</h4>
+            <small>包含「日常刷苹果内容是否影响推流」机制说明与发帖规范</small>
+          </div>
+          <div id="appleTrafficBox"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>五、蒲公英苹果核心词人群画像与上下游搜索词</h4>
+            <small>用于正文与标题自然埋词，承接苹果用户主动搜索长尾流量</small>
+          </div>
+          <div id="appleSearchGrid" class="apple-search-grid"></div>
+        </div>
+      </section>
+
+      <!-- Tab 2: 总览 -->
+      <section class="tab-view" id="view-wash" hidden>
+        <div class="hero-banner glass">
+          <div class="hero-copy">
+            <h2>小红书 3C 行业口碑总览</h2>
+            <p>覆盖华为、Apple、小米、OPPO、vivo 五个品牌的近期热门笔记与评论区讨论，用于监测各品牌自然 UGC 比例、商业内容占比与真实用户反馈。</p>
+          </div>
+          <div class="hero-btns">
+            <button id="btnOnlyRivals" class="primary-btn">查看竞品笔记</button>
+            <button id="btnGoComments" class="ghost-btn">查看热议评论</button>
+          </div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>各品牌内容生态对比</h4>
+            <small>统计自然 UGC 占比、商业度与平均评赞比，点击品牌卡片可直接筛选</small>
+          </div>
+          <div id="brandStrip" class="brand-strip"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>竞品热门自然笔记</h4>
+            <small>Apple、小米、OPPO、vivo 高真实度、高互动自然内容精选</small>
+          </div>
+          <div id="rivalsGrid" class="wash-grid"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>华为内容对照：高商业度 vs 自然 UGC</h4>
+            <small>对比商业报备/软广内容与自然用户内容的互动表现与表达差异</small>
+          </div>
+          <div id="mirrorGrid" class="mirror-grid"></div>
+        </div>
+
+        <div class="card glass mt14" id="hotCommentSection">
+          <div class="card-head">
+            <h4>高讨论度笔记与热评摘录</h4>
+            <small>按评赞比与评论规模筛选的高互动讨论帖及评论区精选回复</small>
+          </div>
+          <div id="hotCommentsGrid" class="wash-grid"></div>
+        </div>
+      </section>
+
+      <!-- Tab 3: 笔记列表 -->
+      <section class="tab-view" id="view-feed" hidden>
+        <div id="feedGrid" class="feed-grid"></div>
+        <div id="feedEmpty" class="empty-state glass" hidden>
+          <b>当前筛选条件下暂无匹配笔记</b>
+          <p>可以适当调低左侧真实度阈值，或放宽品牌、品类筛选条件。</p>
+        </div>
+      </section>
+
+      <!-- Tab 4: 品牌对比 -->
+      <section class="tab-view" id="view-compare" hidden>
+        <div class="chart-grid-2">
+          <div class="card glass">
+            <div class="card-head">
+              <h4>五品牌内容类型分布</h4>
+              <small>自然 UGC、达人评测、疑似软广与报备广告占比对比</small>
+            </div>
+            <div id="chartWater" class="chart-box"></div>
+          </div>
+          <div class="card glass">
+            <div class="card-head">
+              <h4>真实度与评赞比分布</h4>
+              <small>横轴为内容真实度评分，纵轴为评论/点赞比</small>
+            </div>
+            <div id="chartScatter" class="chart-box"></div>
+          </div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>体验维度情感分布</h4>
+            <small>统计当前真实度阈值以上笔记在各体验维度的正负提及</small>
+          </div>
+          <div id="chartAspects" class="chart-box tall"></div>
+        </div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>换机与多机对比样本</h4>
+            <small>归集跨品牌换机、对比评测与双持用户的真实反馈</small>
+          </div>
+          <div id="switchMatrix" class="switch-matrix"></div>
+        </div>
+      </section>
+
+      <!-- Tab 5: 搜索趋势 -->
+      <section class="tab-view" id="view-macro" hidden>
+        <div class="card glass">
+          <div class="card-head">
+            <h4>近 30 日搜索指数趋势</h4>
+            <small>小红书蒲公英核心 3C 关键词日度搜索指数</small>
+          </div>
+          <div id="chartTrend" class="chart-box tall"></div>
+        </div>
+
+        <div id="macroCards" class="macro-cards mt14"></div>
+
+        <div class="card glass mt14">
+          <div class="card-head">
+            <h4>人群画像与上下游搜索词</h4>
+            <div class="pills" id="kwSelector"></div>
+          </div>
+          <div class="kw-detail-grid">
+            <div>
+              <h5>核心人群兴趣分布</h5>
+              <div id="chartProfile" class="chart-box"></div>
+            </div>
+            <div class="rel-words-wrap">
+              <div>
+                <h5>上游搜索词 <small>搜索该词前的关联检索</small></h5>
+                <div id="upWordsList" class="word-list"></div>
+              </div>
+              <div>
+                <h5>下游搜索词 <small>搜索该词后的延伸检索</small></h5>
+                <div id="downWordsList" class="word-list"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Slide-over Drawer: 社媒洞察简报 -->
+  <div id="briefOverlay" class="overlay" hidden></div>
+  <aside id="briefDrawer" class="drawer glass" hidden>
+    <div class="drawer-head">
+      <div>
+        <b>社媒洞察简报</b>
+        <small id="briefMeta">基于当前筛选范围自动汇总</small>
+      </div>
+      <div class="drawer-actions">
+        <button id="btnCopyBrief" class="primary-btn small">复制 Markdown</button>
+        <button id="btnCloseBrief" class="icon-btn">✕</button>
+      </div>
+    </div>
+    <div id="briefBody" class="drawer-body"></div>
+  </aside>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4768 @@
+{
+  "华为手机": {
+    "keyword": "华为手机",
+    "brand": "huawei",
+    "category": "phone",
+    "searchScore": 1150788,
+    "searchScore30bm": -5.1,
+    "noteNum": 97026,
+    "noteNum30bm": 4.4,
+    "userNum": 55814,
+    "impNum": 3996394727,
+    "readNum": 723060201,
+    "engageNum": 20899800,
+    "engageNum30bm": 23.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 89.9
+      },
+      {
+        "name": "摄影",
+        "percent": 2.5
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.5
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 1.5
+      },
+      {
+        "name": "家居家装",
+        "percent": 0.8
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 47.1
+      },
+      {
+        "name": "摄影师",
+        "percent": 19.9
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 14.1
+      },
+      {
+        "name": "学生",
+        "percent": 7.7
+      },
+      {
+        "name": "妈妈",
+        "percent": 6.4
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为阔直板机",
+        "score": 3084017,
+        "noteNum": 66985
+      },
+      {
+        "word": "手机",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "荣耀700",
+        "score": 3396054,
+        "noteNum": 59439
+      },
+      {
+        "word": "华为pura90pro",
+        "score": 421277,
+        "noteNum": 33575
+      },
+      {
+        "word": "华为折叠屏puraxmax",
+        "score": 1463587,
+        "noteNum": 59739
+      },
+      {
+        "word": "华为手机壳",
+        "score": 203788,
+        "noteNum": 55736
+      },
+      {
+        "word": "三星手机",
+        "score": 382927,
+        "noteNum": 33674
+      },
+      {
+        "word": "苹果17",
+        "score": 2703984,
+        "noteNum": 140300
+      },
+      {
+        "word": "苹果18",
+        "score": 9444890,
+        "noteNum": 189202
+      }
+    ],
+    "downWords": [
+      {
+        "word": "华为手机推荐",
+        "score": 505634,
+        "noteNum": 36334
+      },
+      {
+        "word": "华为手机适合父母",
+        "score": 112780,
+        "noteNum": 9721
+      },
+      {
+        "word": "华为mate90",
+        "score": 3134633,
+        "noteNum": 130740
+      },
+      {
+        "word": "小米手机",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "苹果手机",
+        "score": 1416574,
+        "noteNum": 330607
+      },
+      {
+        "word": "华为阔直板",
+        "score": 1591824,
+        "noteNum": 79467
+      },
+      {
+        "word": "华为目前最推荐的手机",
+        "score": 332375,
+        "noteNum": 32627
+      },
+      {
+        "word": "华为puraxview",
+        "score": 3715735,
+        "noteNum": 149307
+      },
+      {
+        "word": "华为手机阔直板",
+        "score": 19022,
+        "noteNum": 10456
+      },
+      {
+        "word": "荣耀手机",
+        "score": 366764,
+        "noteNum": 41972
+      }
+    ],
+    "daily": [
+      {
+        "dateKey": "2026-10-29",
+        "searchScore": "10458",
+        "searchScore30bm": null,
+        "noteNum": 15511,
+        "noteNum30bm": null,
+        "userNum": 11402,
+        "userNum30bm": null,
+        "impNum": 43497390,
+        "impNum30bm": null,
+        "readNum": 8061324,
+        "readNum30bm": null,
+        "engageNum": 205030,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-30",
+        "searchScore": "10963",
+        "searchScore30bm": null,
+        "noteNum": 16006,
+        "noteNum30bm": null,
+        "userNum": 11763,
+        "userNum30bm": null,
+        "impNum": 49634559,
+        "impNum30bm": null,
+        "readNum": 8278260,
+        "readNum30bm": null,
+        "engageNum": 225295,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-31",
+        "searchScore": "12691",
+        "searchScore30bm": null,
+        "noteNum": 15866,
+        "noteNum30bm": null,
+        "userNum": 11702,
+        "userNum30bm": null,
+        "impNum": 47954426,
+        "impNum30bm": null,
+        "readNum": 8608438,
+        "readNum30bm": null,
+        "engageNum": 294055,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-01",
+        "searchScore": "12061",
+        "searchScore30bm": null,
+        "noteNum": 15898,
+        "noteNum30bm": null,
+        "userNum": 11722,
+        "userNum30bm": null,
+        "impNum": 49936084,
+        "impNum30bm": null,
+        "readNum": 8841025,
+        "readNum30bm": null,
+        "engageNum": 269944,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-02",
+        "searchScore": "10612",
+        "searchScore30bm": null,
+        "noteNum": 16256,
+        "noteNum30bm": null,
+        "userNum": 11892,
+        "userNum30bm": null,
+        "impNum": 38472122,
+        "impNum30bm": null,
+        "readNum": 9316100,
+        "readNum30bm": null,
+        "engageNum": 223263,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-03",
+        "searchScore": "10291",
+        "searchScore30bm": null,
+        "noteNum": 15949,
+        "noteNum30bm": null,
+        "userNum": 11653,
+        "userNum30bm": null,
+        "impNum": 41241858,
+        "impNum30bm": null,
+        "readNum": 9667093,
+        "readNum30bm": null,
+        "engageNum": 287155,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-04",
+        "searchScore": "10135",
+        "searchScore30bm": null,
+        "noteNum": 15817,
+        "noteNum30bm": null,
+        "userNum": 11564,
+        "userNum30bm": null,
+        "impNum": 37517274,
+        "impNum30bm": null,
+        "readNum": 7942618,
+        "readNum30bm": null,
+        "engageNum": 263162,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-05",
+        "searchScore": "10567",
+        "searchScore30bm": null,
+        "noteNum": 16110,
+        "noteNum30bm": null,
+        "userNum": 11672,
+        "userNum30bm": null,
+        "impNum": 37179148,
+        "impNum30bm": null,
+        "readNum": 7716436,
+        "readNum30bm": null,
+        "engageNum": 319214,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-06",
+        "searchScore": "10522",
+        "searchScore30bm": null,
+        "noteNum": 16054,
+        "noteNum30bm": null,
+        "userNum": 11535,
+        "userNum30bm": null,
+        "impNum": 40326916,
+        "impNum30bm": null,
+        "readNum": 6237772,
+        "readNum30bm": null,
+        "engageNum": 220351,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-07",
+        "searchScore": "12239",
+        "searchScore30bm": null,
+        "noteNum": 15647,
+        "noteNum30bm": null,
+        "userNum": 11183,
+        "userNum30bm": null,
+        "impNum": 39477392,
+        "impNum30bm": null,
+        "readNum": 7365991,
+        "readNum30bm": null,
+        "engageNum": 262368,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-08",
+        "searchScore": "11128",
+        "searchScore30bm": null,
+        "noteNum": 15199,
+        "noteNum30bm": null,
+        "userNum": 10847,
+        "userNum30bm": null,
+        "impNum": 38735287,
+        "impNum30bm": null,
+        "readNum": 7334759,
+        "readNum30bm": null,
+        "engageNum": 205871,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-09",
+        "searchScore": "10112",
+        "searchScore30bm": null,
+        "noteNum": 14931,
+        "noteNum30bm": null,
+        "userNum": 10517,
+        "userNum30bm": null,
+        "impNum": 40028387,
+        "impNum30bm": null,
+        "readNum": 6774313,
+        "readNum30bm": null,
+        "engageNum": 173865,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-10",
+        "searchScore": "9604",
+        "searchScore30bm": null,
+        "noteNum": 14768,
+        "noteNum30bm": null,
+        "userNum": 10430,
+        "userNum30bm": null,
+        "impNum": 41169550,
+        "impNum30bm": null,
+        "readNum": 7090007,
+        "readNum30bm": null,
+        "engageNum": 187644,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-11",
+        "searchScore": "11217",
+        "searchScore30bm": null,
+        "noteNum": 14867,
+        "noteNum30bm": null,
+        "userNum": 10481,
+        "userNum30bm": null,
+        "impNum": 43804111,
+        "impNum30bm": null,
+        "readNum": 9101242,
+        "readNum30bm": null,
+        "engageNum": 257972,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-12",
+        "searchScore": "9908",
+        "searchScore30bm": null,
+        "noteNum": 14406,
+        "noteNum30bm": null,
+        "userNum": 10215,
+        "userNum30bm": null,
+        "impNum": 36805525,
+        "impNum30bm": null,
+        "readNum": 6605478,
+        "readNum30bm": null,
+        "engageNum": 193269,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-13",
+        "searchScore": "10532",
+        "searchScore30bm": null,
+        "noteNum": 14213,
+        "noteNum30bm": null,
+        "userNum": 10096,
+        "userNum30bm": null,
+        "impNum": 42455505,
+        "impNum30bm": null,
+        "readNum": 7487484,
+        "readNum30bm": null,
+        "engageNum": 292787,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-14",
+        "searchScore": "12128",
+        "searchScore30bm": null,
+        "noteNum": 13994,
+        "noteNum30bm": null,
+        "userNum": 9984,
+        "userNum30bm": null,
+        "impNum": 40823267,
+        "impNum30bm": null,
+        "readNum": 8415277,
+        "readNum30bm": null,
+        "engageNum": 370340,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-15",
+        "searchScore": "11297",
+        "searchScore30bm": null,
+        "noteNum": 13982,
+        "noteNum30bm": null,
+        "userNum": 9950,
+        "userNum30bm": null,
+        "impNum": 37877603,
+        "impNum30bm": null,
+        "readNum": 9165020,
+        "readNum30bm": null,
+        "engageNum": 540189,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-16",
+        "searchScore": "10508",
+        "searchScore30bm": null,
+        "noteNum": 13792,
+        "noteNum30bm": null,
+        "userNum": 9911,
+        "userNum30bm": null,
+        "impNum": 46033226,
+        "impNum30bm": null,
+        "readNum": 7757690,
+        "readNum30bm": null,
+        "engageNum": 393636,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-17",
+        "searchScore": "9717",
+        "searchScore30bm": null,
+        "noteNum": 14003,
+        "noteNum30bm": null,
+        "userNum": 10017,
+        "userNum30bm": null,
+        "impNum": 39966236,
+        "impNum30bm": null,
+        "readNum": 6893629,
+        "readNum30bm": null,
+        "engageNum": 285155,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-18",
+        "searchScore": "9320",
+        "searchScore30bm": null,
+        "noteNum": 13651,
+        "noteNum30bm": null,
+        "userNum": 9772,
+        "userNum30bm": null,
+        "impNum": 37933139,
+        "impNum30bm": null,
+        "readNum": 6693624,
+        "readNum30bm": null,
+        "engageNum": 295852,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-19",
+        "searchScore": "9519",
+        "searchScore30bm": null,
+        "noteNum": 13890,
+        "noteNum30bm": null,
+        "userNum": 9932,
+        "userNum30bm": null,
+        "impNum": 38400477,
+        "impNum30bm": null,
+        "readNum": 7297227,
+        "readNum30bm": null,
+        "engageNum": 282679,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-20",
+        "searchScore": "9651",
+        "searchScore30bm": null,
+        "noteNum": 14202,
+        "noteNum30bm": null,
+        "userNum": 10104,
+        "userNum30bm": null,
+        "impNum": 41760722,
+        "impNum30bm": null,
+        "readNum": 7348922,
+        "readNum30bm": null,
+        "engageNum": 278315,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-21",
+        "searchScore": "11945",
+        "searchScore30bm": null,
+        "noteNum": 14623,
+        "noteNum30bm": null,
+        "userNum": 10393,
+        "userNum30bm": null,
+        "impNum": 37368083,
+        "impNum30bm": null,
+        "readNum": 7813848,
+        "readNum30bm": null,
+        "engageNum": 310552,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-22",
+        "searchScore": "11302",
+        "searchScore30bm": null,
+        "noteNum": 14416,
+        "noteNum30bm": null,
+        "userNum": 10262,
+        "userNum30bm": null,
+        "impNum": 36262313,
+        "impNum30bm": null,
+        "readNum": 7183821,
+        "readNum30bm": null,
+        "engageNum": 262149,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-23",
+        "searchScore": "10323",
+        "searchScore30bm": null,
+        "noteNum": 14226,
+        "noteNum30bm": null,
+        "userNum": 10152,
+        "userNum30bm": null,
+        "impNum": 35373313,
+        "impNum30bm": null,
+        "readNum": 5899985,
+        "readNum30bm": null,
+        "engageNum": 164416,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-24",
+        "searchScore": "10752",
+        "searchScore30bm": null,
+        "noteNum": 14277,
+        "noteNum30bm": null,
+        "userNum": 10201,
+        "userNum30bm": null,
+        "impNum": 37636881,
+        "impNum30bm": null,
+        "readNum": 7576394,
+        "readNum30bm": null,
+        "engageNum": 172759,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-25",
+        "searchScore": "11278",
+        "searchScore30bm": null,
+        "noteNum": 14276,
+        "noteNum30bm": null,
+        "userNum": 10239,
+        "userNum30bm": null,
+        "impNum": 43658433,
+        "impNum30bm": null,
+        "readNum": 8640942,
+        "readNum30bm": null,
+        "engageNum": 260965,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-26",
+        "searchScore": "10561",
+        "searchScore30bm": null,
+        "noteNum": 14407,
+        "noteNum30bm": null,
+        "userNum": 10327,
+        "userNum30bm": null,
+        "impNum": 43452963,
+        "impNum30bm": null,
+        "readNum": 9019462,
+        "readNum30bm": null,
+        "engageNum": 297622,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-27",
+        "searchScore": "11329",
+        "searchScore30bm": null,
+        "noteNum": 14430,
+        "noteNum30bm": null,
+        "userNum": 10340,
+        "userNum30bm": null,
+        "impNum": 40126481,
+        "impNum30bm": null,
+        "readNum": 7988593,
+        "readNum30bm": null,
+        "engageNum": 205142,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      }
+    ]
+  },
+  "iPhone": {
+    "keyword": "iPhone",
+    "brand": "apple",
+    "category": "phone",
+    "searchScore": 574056,
+    "searchScore30bm": -17.8,
+    "noteNum": 147195,
+    "noteNum30bm": -5.9,
+    "userNum": 92682,
+    "impNum": 7693787998,
+    "readNum": 1653827554,
+    "engageNum": 56213763,
+    "engageNum30bm": -25.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 91.9
+      },
+      {
+        "name": "摄影",
+        "percent": 1.8
+      },
+      {
+        "name": "素材",
+        "percent": 1.2
+      },
+      {
+        "name": "生活记录",
+        "percent": 1
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 1
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 49
+      },
+      {
+        "name": "摄影师",
+        "percent": 16.3
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 13
+      },
+      {
+        "name": "学生",
+        "percent": 7.6
+      },
+      {
+        "name": "留学背景",
+        "percent": 7.1
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "苹果",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "ipad壁纸",
+        "score": 3940859,
+        "noteNum": 250924
+      },
+      {
+        "word": "壁纸",
+        "score": 57065413,
+        "noteNum": 2000663
+      },
+      {
+        "word": "苹果手机",
+        "score": 1416574,
+        "noteNum": 330607
+      },
+      {
+        "word": "手机",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "ipone",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "iwatch",
+        "score": 2223828,
+        "noteNum": 56790
+      },
+      {
+        "word": "oppo",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "ip",
+        "score": 0,
+        "noteNum": 0
+      }
+    ],
+    "downWords": [
+      {
+        "word": "iphone duo",
+        "score": 10797930,
+        "noteNum": 221937
+      },
+      {
+        "word": "iphone18",
+        "score": 8806401,
+        "noteNum": 185884
+      },
+      {
+        "word": "iphone air",
+        "score": 805356,
+        "noteNum": 37578
+      },
+      {
+        "word": "iphone17",
+        "score": 2013842,
+        "noteNum": 110402
+      },
+      {
+        "word": "iphone20",
+        "score": 507862,
+        "noteNum": 34369
+      },
+      {
+        "word": "iphone7p",
+        "score": 370778,
+        "noteNum": 40030
+      },
+      {
+        "word": "iphone18promax",
+        "score": 6104367,
+        "noteNum": 212709
+      },
+      {
+        "word": "iphoneair",
+        "score": 549083,
+        "noteNum": 42853
+      },
+      {
+        "word": "iphone17pro",
+        "score": 1429065,
+        "noteNum": 104847
+      },
+      {
+        "word": "iphoneduo",
+        "score": 1208203,
+        "noteNum": 116450
+      }
+    ],
+    "daily": [
+      {
+        "dateKey": "2026-10-29",
+        "searchScore": "3973",
+        "searchScore30bm": null,
+        "noteNum": 18369,
+        "noteNum30bm": null,
+        "userNum": 14612,
+        "userNum30bm": null,
+        "impNum": 63905991,
+        "impNum30bm": null,
+        "readNum": 13801857,
+        "readNum30bm": null,
+        "engageNum": 424751,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-30",
+        "searchScore": "4190",
+        "searchScore30bm": null,
+        "noteNum": 18184,
+        "noteNum30bm": null,
+        "userNum": 14444,
+        "userNum30bm": null,
+        "impNum": 66695056,
+        "impNum30bm": null,
+        "readNum": 13843807,
+        "readNum30bm": null,
+        "engageNum": 422628,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-31",
+        "searchScore": "4608",
+        "searchScore30bm": null,
+        "noteNum": 18066,
+        "noteNum30bm": null,
+        "userNum": 14251,
+        "userNum30bm": null,
+        "impNum": 70392425,
+        "impNum30bm": null,
+        "readNum": 16338466,
+        "readNum30bm": null,
+        "engageNum": 586091,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-01",
+        "searchScore": "4487",
+        "searchScore30bm": null,
+        "noteNum": 18415,
+        "noteNum30bm": null,
+        "userNum": 14537,
+        "userNum30bm": null,
+        "impNum": 69274835,
+        "impNum30bm": null,
+        "readNum": 16095121,
+        "readNum30bm": null,
+        "engageNum": 617140,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-02",
+        "searchScore": "4114",
+        "searchScore30bm": null,
+        "noteNum": 17490,
+        "noteNum30bm": null,
+        "userNum": 13889,
+        "userNum30bm": null,
+        "impNum": 53726728,
+        "impNum30bm": null,
+        "readNum": 10995180,
+        "readNum30bm": null,
+        "engageNum": 425091,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-03",
+        "searchScore": "3862",
+        "searchScore30bm": null,
+        "noteNum": 17156,
+        "noteNum30bm": null,
+        "userNum": 13623,
+        "userNum30bm": null,
+        "impNum": 54535932,
+        "impNum30bm": null,
+        "readNum": 10119832,
+        "readNum30bm": null,
+        "engageNum": 398721,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-04",
+        "searchScore": "4315",
+        "searchScore30bm": null,
+        "noteNum": 16992,
+        "noteNum30bm": null,
+        "userNum": 13577,
+        "userNum30bm": null,
+        "impNum": 55828517,
+        "impNum30bm": null,
+        "readNum": 10626870,
+        "readNum30bm": null,
+        "engageNum": 397087,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-05",
+        "searchScore": "3704",
+        "searchScore30bm": null,
+        "noteNum": 16965,
+        "noteNum30bm": null,
+        "userNum": 13499,
+        "userNum30bm": null,
+        "impNum": 51400034,
+        "impNum30bm": null,
+        "readNum": 9021183,
+        "readNum30bm": null,
+        "engageNum": 326611,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-06",
+        "searchScore": "3809",
+        "searchScore30bm": null,
+        "noteNum": 16247,
+        "noteNum30bm": null,
+        "userNum": 12945,
+        "userNum30bm": null,
+        "impNum": 46848778,
+        "impNum30bm": null,
+        "readNum": 8609415,
+        "readNum30bm": null,
+        "engageNum": 314417,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-07",
+        "searchScore": "4413",
+        "searchScore30bm": null,
+        "noteNum": 16053,
+        "noteNum30bm": null,
+        "userNum": 12805,
+        "userNum30bm": null,
+        "impNum": 54618553,
+        "impNum30bm": null,
+        "readNum": 11286072,
+        "readNum30bm": null,
+        "engageNum": 421554,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-08",
+        "searchScore": "4722",
+        "searchScore30bm": null,
+        "noteNum": 15797,
+        "noteNum30bm": null,
+        "userNum": 12522,
+        "userNum30bm": null,
+        "impNum": 57085869,
+        "impNum30bm": null,
+        "readNum": 12238547,
+        "readNum30bm": null,
+        "engageNum": 382349,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-09",
+        "searchScore": "4061",
+        "searchScore30bm": null,
+        "noteNum": 15785,
+        "noteNum30bm": null,
+        "userNum": 12534,
+        "userNum30bm": null,
+        "impNum": 54302010,
+        "impNum30bm": null,
+        "readNum": 10654873,
+        "readNum30bm": null,
+        "engageNum": 320148,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-10",
+        "searchScore": "3963",
+        "searchScore30bm": null,
+        "noteNum": 15652,
+        "noteNum30bm": null,
+        "userNum": 12326,
+        "userNum30bm": null,
+        "impNum": 52148613,
+        "impNum30bm": null,
+        "readNum": 11335313,
+        "readNum30bm": null,
+        "engageNum": 370035,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-11",
+        "searchScore": "3770",
+        "searchScore30bm": null,
+        "noteNum": 16672,
+        "noteNum30bm": null,
+        "userNum": 13085,
+        "userNum30bm": null,
+        "impNum": 51983960,
+        "impNum30bm": null,
+        "readNum": 10455451,
+        "readNum30bm": null,
+        "engageNum": 387482,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-12",
+        "searchScore": "3476",
+        "searchScore30bm": null,
+        "noteNum": 16585,
+        "noteNum30bm": null,
+        "userNum": 12967,
+        "userNum30bm": null,
+        "impNum": 47468060,
+        "impNum30bm": null,
+        "readNum": 9045553,
+        "readNum30bm": null,
+        "engageNum": 379062,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-13",
+        "searchScore": "3526",
+        "searchScore30bm": null,
+        "noteNum": 17212,
+        "noteNum30bm": null,
+        "userNum": 13412,
+        "userNum30bm": null,
+        "impNum": 46191781,
+        "impNum30bm": null,
+        "readNum": 8278486,
+        "readNum30bm": null,
+        "engageNum": 358523,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-14",
+        "searchScore": "4272",
+        "searchScore30bm": null,
+        "noteNum": 17293,
+        "noteNum30bm": null,
+        "userNum": 13453,
+        "userNum30bm": null,
+        "impNum": 56218414,
+        "impNum30bm": null,
+        "readNum": 11061633,
+        "readNum30bm": null,
+        "engageNum": 507210,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-15",
+        "searchScore": "4135",
+        "searchScore30bm": null,
+        "noteNum": 17198,
+        "noteNum30bm": null,
+        "userNum": 13381,
+        "userNum30bm": null,
+        "impNum": 58309949,
+        "impNum30bm": null,
+        "readNum": 13159656,
+        "readNum30bm": null,
+        "engageNum": 722763,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-16",
+        "searchScore": "3669",
+        "searchScore30bm": null,
+        "noteNum": 17337,
+        "noteNum30bm": null,
+        "userNum": 13502,
+        "userNum30bm": null,
+        "impNum": 64578814,
+        "impNum30bm": null,
+        "readNum": 12608733,
+        "readNum30bm": null,
+        "engageNum": 571154,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-17",
+        "searchScore": "3632",
+        "searchScore30bm": null,
+        "noteNum": 17294,
+        "noteNum30bm": null,
+        "userNum": 13542,
+        "userNum30bm": null,
+        "impNum": 56385318,
+        "impNum30bm": null,
+        "readNum": 10893663,
+        "readNum30bm": null,
+        "engageNum": 502153,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-18",
+        "searchScore": "3394",
+        "searchScore30bm": null,
+        "noteNum": 16042,
+        "noteNum30bm": null,
+        "userNum": 12577,
+        "userNum30bm": null,
+        "impNum": 47295139,
+        "impNum30bm": null,
+        "readNum": 9368589,
+        "readNum30bm": null,
+        "engageNum": 392743,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-19",
+        "searchScore": "3296",
+        "searchScore30bm": null,
+        "noteNum": 16064,
+        "noteNum30bm": null,
+        "userNum": 12621,
+        "userNum30bm": null,
+        "impNum": 45773860,
+        "impNum30bm": null,
+        "readNum": 9636427,
+        "readNum30bm": null,
+        "engageNum": 362412,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-20",
+        "searchScore": "3214",
+        "searchScore30bm": null,
+        "noteNum": 15243,
+        "noteNum30bm": null,
+        "userNum": 12093,
+        "userNum30bm": null,
+        "impNum": 44002690,
+        "impNum30bm": null,
+        "readNum": 8634654,
+        "readNum30bm": null,
+        "engageNum": 380074,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-21",
+        "searchScore": "3764",
+        "searchScore30bm": null,
+        "noteNum": 15087,
+        "noteNum30bm": null,
+        "userNum": 11945,
+        "userNum30bm": null,
+        "impNum": 37917321,
+        "impNum30bm": null,
+        "readNum": 8523335,
+        "readNum30bm": null,
+        "engageNum": 362812,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-22",
+        "searchScore": "3796",
+        "searchScore30bm": null,
+        "noteNum": 14668,
+        "noteNum30bm": null,
+        "userNum": 11709,
+        "userNum30bm": null,
+        "impNum": 37562994,
+        "impNum30bm": null,
+        "readNum": 7876976,
+        "readNum30bm": null,
+        "engageNum": 288038,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-23",
+        "searchScore": "3561",
+        "searchScore30bm": null,
+        "noteNum": 14519,
+        "noteNum30bm": null,
+        "userNum": 11597,
+        "userNum30bm": null,
+        "impNum": 34634984,
+        "impNum30bm": null,
+        "readNum": 7127394,
+        "readNum30bm": null,
+        "engageNum": 220939,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-24",
+        "searchScore": "3614",
+        "searchScore30bm": null,
+        "noteNum": 14322,
+        "noteNum30bm": null,
+        "userNum": 11431,
+        "userNum30bm": null,
+        "impNum": 34152130,
+        "impNum30bm": null,
+        "readNum": 8219713,
+        "readNum30bm": null,
+        "engageNum": 416582,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-25",
+        "searchScore": "3111",
+        "searchScore30bm": null,
+        "noteNum": 14198,
+        "noteNum30bm": null,
+        "userNum": 11249,
+        "userNum30bm": null,
+        "impNum": 36795164,
+        "impNum30bm": null,
+        "readNum": 8170995,
+        "readNum30bm": null,
+        "engageNum": 443875,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-26",
+        "searchScore": "3360",
+        "searchScore30bm": null,
+        "noteNum": 14229,
+        "noteNum30bm": null,
+        "userNum": 11331,
+        "userNum30bm": null,
+        "impNum": 41546708,
+        "impNum30bm": null,
+        "readNum": 9370097,
+        "readNum30bm": null,
+        "engageNum": 496720,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-27",
+        "searchScore": "3368",
+        "searchScore30bm": null,
+        "noteNum": 14595,
+        "noteNum30bm": null,
+        "userNum": 11582,
+        "userNum30bm": null,
+        "impNum": 41238863,
+        "impNum30bm": null,
+        "readNum": 9581413,
+        "readNum30bm": null,
+        "engageNum": 486879,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      }
+    ]
+  },
+  "小米手机": {
+    "keyword": "小米手机",
+    "brand": "xiaomi",
+    "category": "phone",
+    "searchScore": 0,
+    "searchScore30bm": -11.4,
+    "noteNum": 0,
+    "noteNum30bm": -0.9,
+    "userNum": 0,
+    "impNum": 0,
+    "readNum": 0,
+    "engageNum": 0,
+    "engageNum30bm": -25.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 87.1
+      },
+      {
+        "name": "摄影",
+        "percent": 4
+      },
+      {
+        "name": "汽车",
+        "percent": 2.7
+      },
+      {
+        "name": "家居家装",
+        "percent": 1.3
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.2
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 50.7
+      },
+      {
+        "name": "摄影师",
+        "percent": 21.7
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 14.1
+      },
+      {
+        "name": "学生",
+        "percent": 7.3
+      },
+      {
+        "name": "运营",
+        "percent": 5.7
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "小米",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为手机",
+        "score": 1150788,
+        "noteNum": 97026
+      },
+      {
+        "word": "手机推荐",
+        "score": 1351354,
+        "noteNum": 128591
+      },
+      {
+        "word": "荣耀700",
+        "score": 3396054,
+        "noteNum": 59439
+      },
+      {
+        "word": "手机",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "小米手环",
+        "score": 1546325,
+        "noteNum": 46448
+      },
+      {
+        "word": "小米su7",
+        "score": 3048564,
+        "noteNum": 94754
+      },
+      {
+        "word": "华为mate90",
+        "score": 3134633,
+        "noteNum": 130740
+      },
+      {
+        "word": "三星手机",
+        "score": 382927,
+        "noteNum": 33674
+      }
+    ],
+    "downWords": [
+      {
+        "word": "小米手机性价比推荐",
+        "score": 160951,
+        "noteNum": 15708
+      },
+      {
+        "word": "小米手机17pro",
+        "score": 48636,
+        "noteNum": 8807
+      },
+      {
+        "word": "oppo",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "小米手机推荐",
+        "score": 134004,
+        "noteNum": 15012
+      },
+      {
+        "word": "小米18pro",
+        "score": 1954117,
+        "noteNum": 57071
+      },
+      {
+        "word": "oppo手机",
+        "score": 166073,
+        "noteNum": 31225
+      },
+      {
+        "word": "小米17pro",
+        "score": 1024937,
+        "noteNum": 37944
+      },
+      {
+        "word": "小米17",
+        "score": 678722,
+        "noteNum": 41027
+      },
+      {
+        "word": "vivo手机",
+        "score": 320934,
+        "noteNum": 34035
+      },
+      {
+        "word": "小米18",
+        "score": 978398,
+        "noteNum": 54172
+      }
+    ],
+    "daily": [
+      {
+        "dateKey": "2026-10-29",
+        "searchScore": "6408",
+        "searchScore30bm": null,
+        "noteNum": 8969,
+        "noteNum30bm": null,
+        "userNum": 7210,
+        "userNum30bm": null,
+        "impNum": 30359110,
+        "impNum30bm": null,
+        "readNum": 6683519,
+        "readNum30bm": null,
+        "engageNum": 198593,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-30",
+        "searchScore": "6902",
+        "searchScore30bm": null,
+        "noteNum": 8937,
+        "noteNum30bm": null,
+        "userNum": 7180,
+        "userNum30bm": null,
+        "impNum": 30619030,
+        "impNum30bm": null,
+        "readNum": 5713240,
+        "readNum30bm": null,
+        "engageNum": 164096,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-31",
+        "searchScore": "7201",
+        "searchScore30bm": null,
+        "noteNum": 8767,
+        "noteNum30bm": null,
+        "userNum": 7051,
+        "userNum30bm": null,
+        "impNum": 31691523,
+        "impNum30bm": null,
+        "readNum": 5546353,
+        "readNum30bm": null,
+        "engageNum": 158046,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-01",
+        "searchScore": "6910",
+        "searchScore30bm": null,
+        "noteNum": 8789,
+        "noteNum30bm": null,
+        "userNum": 7072,
+        "userNum30bm": null,
+        "impNum": 29841606,
+        "impNum30bm": null,
+        "readNum": 5149734,
+        "readNum30bm": null,
+        "engageNum": 136210,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-02",
+        "searchScore": "6286",
+        "searchScore30bm": null,
+        "noteNum": 8797,
+        "noteNum30bm": null,
+        "userNum": 7053,
+        "userNum30bm": null,
+        "impNum": 22845985,
+        "impNum30bm": null,
+        "readNum": 4070566,
+        "readNum30bm": null,
+        "engageNum": 113399,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-03",
+        "searchScore": "5950",
+        "searchScore30bm": null,
+        "noteNum": 8805,
+        "noteNum30bm": null,
+        "userNum": 7071,
+        "userNum30bm": null,
+        "impNum": 24073256,
+        "impNum30bm": null,
+        "readNum": 4058493,
+        "readNum30bm": null,
+        "engageNum": 91725,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-04",
+        "searchScore": "5966",
+        "searchScore30bm": null,
+        "noteNum": 8647,
+        "noteNum30bm": null,
+        "userNum": 6967,
+        "userNum30bm": null,
+        "impNum": 24185676,
+        "impNum30bm": null,
+        "readNum": 3868435,
+        "readNum30bm": null,
+        "engageNum": 100472,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-05",
+        "searchScore": "6265",
+        "searchScore30bm": null,
+        "noteNum": 8598,
+        "noteNum30bm": null,
+        "userNum": 6902,
+        "userNum30bm": null,
+        "impNum": 22861578,
+        "impNum30bm": null,
+        "readNum": 3793254,
+        "readNum30bm": null,
+        "engageNum": 89608,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-06",
+        "searchScore": "6185",
+        "searchScore30bm": null,
+        "noteNum": 8582,
+        "noteNum30bm": null,
+        "userNum": 6862,
+        "userNum30bm": null,
+        "impNum": 21779544,
+        "impNum30bm": null,
+        "readNum": 3541893,
+        "readNum30bm": null,
+        "engageNum": 99077,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-07",
+        "searchScore": "7236",
+        "searchScore30bm": null,
+        "noteNum": 8738,
+        "noteNum30bm": null,
+        "userNum": 7007,
+        "userNum30bm": null,
+        "impNum": 25103175,
+        "impNum30bm": null,
+        "readNum": 4077366,
+        "readNum30bm": null,
+        "engageNum": 108493,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-08",
+        "searchScore": "6976",
+        "searchScore30bm": null,
+        "noteNum": 8707,
+        "noteNum30bm": null,
+        "userNum": 6922,
+        "userNum30bm": null,
+        "impNum": 26687956,
+        "impNum30bm": null,
+        "readNum": 4306614,
+        "readNum30bm": null,
+        "engageNum": 98776,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-09",
+        "searchScore": "6024",
+        "searchScore30bm": null,
+        "noteNum": 8613,
+        "noteNum30bm": null,
+        "userNum": 6837,
+        "userNum30bm": null,
+        "impNum": 27133409,
+        "impNum30bm": null,
+        "readNum": 4204144,
+        "readNum30bm": null,
+        "engageNum": 113717,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-10",
+        "searchScore": "6122",
+        "searchScore30bm": null,
+        "noteNum": 8589,
+        "noteNum30bm": null,
+        "userNum": 6839,
+        "userNum30bm": null,
+        "impNum": 26574717,
+        "impNum30bm": null,
+        "readNum": 4430090,
+        "readNum30bm": null,
+        "engageNum": 121446,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-11",
+        "searchScore": "6214",
+        "searchScore30bm": null,
+        "noteNum": 8503,
+        "noteNum30bm": null,
+        "userNum": 6731,
+        "userNum30bm": null,
+        "impNum": 23296243,
+        "impNum30bm": null,
+        "readNum": 3901307,
+        "readNum30bm": null,
+        "engageNum": 108326,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-12",
+        "searchScore": "5683",
+        "searchScore30bm": null,
+        "noteNum": 8608,
+        "noteNum30bm": null,
+        "userNum": 6825,
+        "userNum30bm": null,
+        "impNum": 19506379,
+        "impNum30bm": null,
+        "readNum": 3070415,
+        "readNum30bm": null,
+        "engageNum": 120083,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-13",
+        "searchScore": "6032",
+        "searchScore30bm": null,
+        "noteNum": 8489,
+        "noteNum30bm": null,
+        "userNum": 6730,
+        "userNum30bm": null,
+        "impNum": 20012373,
+        "impNum30bm": null,
+        "readNum": 2943241,
+        "readNum30bm": null,
+        "engageNum": 150735,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-14",
+        "searchScore": "6664",
+        "searchScore30bm": null,
+        "noteNum": 8417,
+        "noteNum30bm": null,
+        "userNum": 6686,
+        "userNum30bm": null,
+        "impNum": 23124721,
+        "impNum30bm": null,
+        "readNum": 3581568,
+        "readNum30bm": null,
+        "engageNum": 159483,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-15",
+        "searchScore": "6680",
+        "searchScore30bm": null,
+        "noteNum": 8231,
+        "noteNum30bm": null,
+        "userNum": 6611,
+        "userNum30bm": null,
+        "impNum": 20559437,
+        "impNum30bm": null,
+        "readNum": 3148107,
+        "readNum30bm": null,
+        "engageNum": 119680,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-16",
+        "searchScore": "6460",
+        "searchScore30bm": null,
+        "noteNum": 8339,
+        "noteNum30bm": null,
+        "userNum": 6731,
+        "userNum30bm": null,
+        "impNum": 29802005,
+        "impNum30bm": null,
+        "readNum": 3658437,
+        "readNum30bm": null,
+        "engageNum": 142930,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-17",
+        "searchScore": "6005",
+        "searchScore30bm": null,
+        "noteNum": 8063,
+        "noteNum30bm": null,
+        "userNum": 6528,
+        "userNum30bm": null,
+        "impNum": 21634924,
+        "impNum30bm": null,
+        "readNum": 3515062,
+        "readNum30bm": null,
+        "engageNum": 177506,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-18",
+        "searchScore": "5963",
+        "searchScore30bm": null,
+        "noteNum": 8023,
+        "noteNum30bm": null,
+        "userNum": 6524,
+        "userNum30bm": null,
+        "impNum": 21494929,
+        "impNum30bm": null,
+        "readNum": 3435473,
+        "readNum30bm": null,
+        "engageNum": 111647,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-19",
+        "searchScore": "5587",
+        "searchScore30bm": null,
+        "noteNum": 7942,
+        "noteNum30bm": null,
+        "userNum": 6453,
+        "userNum30bm": null,
+        "impNum": 20380529,
+        "impNum30bm": null,
+        "readNum": 3234347,
+        "readNum30bm": null,
+        "engageNum": 104185,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-20",
+        "searchScore": "5749",
+        "searchScore30bm": null,
+        "noteNum": 7937,
+        "noteNum30bm": null,
+        "userNum": 6437,
+        "userNum30bm": null,
+        "impNum": 25972741,
+        "impNum30bm": null,
+        "readNum": 3924035,
+        "readNum30bm": null,
+        "engageNum": 149782,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-21",
+        "searchScore": "6913",
+        "searchScore30bm": null,
+        "noteNum": 7968,
+        "noteNum30bm": null,
+        "userNum": 6431,
+        "userNum30bm": null,
+        "impNum": 19846283,
+        "impNum30bm": null,
+        "readNum": 3742736,
+        "readNum30bm": null,
+        "engageNum": 127950,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-22",
+        "searchScore": "6720",
+        "searchScore30bm": null,
+        "noteNum": 7984,
+        "noteNum30bm": null,
+        "userNum": 6429,
+        "userNum30bm": null,
+        "impNum": 19885984,
+        "impNum30bm": null,
+        "readNum": 3434965,
+        "readNum30bm": null,
+        "engageNum": 97102,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-23",
+        "searchScore": "6217",
+        "searchScore30bm": null,
+        "noteNum": 7704,
+        "noteNum30bm": null,
+        "userNum": 6215,
+        "userNum30bm": null,
+        "impNum": 21353384,
+        "impNum30bm": null,
+        "readNum": 3490099,
+        "readNum30bm": null,
+        "engageNum": 85901,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-24",
+        "searchScore": "5984",
+        "searchScore30bm": null,
+        "noteNum": 7799,
+        "noteNum30bm": null,
+        "userNum": 6297,
+        "userNum30bm": null,
+        "impNum": 17955122,
+        "impNum30bm": null,
+        "readNum": 3088711,
+        "readNum30bm": null,
+        "engageNum": 74328,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-25",
+        "searchScore": "5905",
+        "searchScore30bm": null,
+        "noteNum": 7685,
+        "noteNum30bm": null,
+        "userNum": 6191,
+        "userNum30bm": null,
+        "impNum": 18256742,
+        "impNum30bm": null,
+        "readNum": 3027235,
+        "readNum30bm": null,
+        "engageNum": 71154,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-26",
+        "searchScore": "6087",
+        "searchScore30bm": null,
+        "noteNum": 7724,
+        "noteNum30bm": null,
+        "userNum": 6218,
+        "userNum30bm": null,
+        "impNum": 21192127,
+        "impNum30bm": null,
+        "readNum": 3462852,
+        "readNum30bm": null,
+        "engageNum": 73483,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-27",
+        "searchScore": "6127",
+        "searchScore30bm": null,
+        "noteNum": 7780,
+        "noteNum30bm": null,
+        "userNum": 6255,
+        "userNum30bm": null,
+        "impNum": 21031026,
+        "impNum30bm": null,
+        "readNum": 3786554,
+        "readNum30bm": null,
+        "engageNum": 76252,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      }
+    ]
+  },
+  "华为Pura": {
+    "keyword": "华为Pura",
+    "brand": "huawei",
+    "category": "phone",
+    "searchScore": 7564,
+    "searchScore30bm": 48.6,
+    "noteNum": 8323,
+    "noteNum30bm": 175.1,
+    "userNum": 6704,
+    "impNum": 639303239,
+    "readNum": 87079022,
+    "engageNum": 1644587,
+    "engageNum30bm": 66.2,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 88.9
+      },
+      {
+        "name": "摄影",
+        "percent": 2.6
+      },
+      {
+        "name": "生活记录",
+        "percent": 1.9
+      },
+      {
+        "name": "素材",
+        "percent": 1.1
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 1
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 61.9
+      },
+      {
+        "name": "摄影师",
+        "percent": 15
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 10.9
+      },
+      {
+        "name": "学生",
+        "percent": 8.9
+      },
+      {
+        "name": "创业者",
+        "percent": 4.8
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "华为puraxview",
+        "score": 3715735,
+        "noteNum": 149307
+      },
+      {
+        "word": "华为pura90pro",
+        "score": 421277,
+        "noteNum": 33575
+      },
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为mate90",
+        "score": 3134633,
+        "noteNum": 130740
+      },
+      {
+        "word": "华为手机",
+        "score": 1150788,
+        "noteNum": 97026
+      },
+      {
+        "word": "华为阔直板",
+        "score": 1591824,
+        "noteNum": 79467
+      },
+      {
+        "word": "华为折叠屏puraxmax",
+        "score": 1463587,
+        "noteNum": 59739
+      },
+      {
+        "word": "华为purax手机壳",
+        "score": 148334,
+        "noteNum": 25854
+      },
+      {
+        "word": "华为mate80",
+        "score": 1039470,
+        "noteNum": 49239
+      },
+      {
+        "word": "华为pura x max价格",
+        "score": 19237,
+        "noteNum": 5982
+      }
+    ],
+    "downWords": [
+      {
+        "word": "华为purax",
+        "score": 1120308,
+        "noteNum": 49443
+      },
+      {
+        "word": "华为puraxmax",
+        "score": 1139077,
+        "noteNum": 62015
+      },
+      {
+        "word": "华为pura90",
+        "score": 262889,
+        "noteNum": 27047
+      },
+      {
+        "word": "华为pura x",
+        "score": 144672,
+        "noteNum": 24215
+      },
+      {
+        "word": "华为pura80",
+        "score": 186983,
+        "noteNum": 18532
+      },
+      {
+        "word": "华为pura系列",
+        "score": 19417,
+        "noteNum": 6207
+      },
+      {
+        "word": "华为mate",
+        "score": 92902,
+        "noteNum": 21910
+      },
+      {
+        "word": "华为折叠",
+        "score": 377900,
+        "noteNum": 58214
+      },
+      {
+        "word": "华为pura70",
+        "score": 69784,
+        "noteNum": 6690
+      },
+      {
+        "word": "华为purax max",
+        "score": 254010,
+        "noteNum": 23722
+      }
+    ],
+    "daily": [
+      {
+        "dateKey": "2026-10-29",
+        "searchScore": "105",
+        "searchScore30bm": null,
+        "noteNum": 1168,
+        "noteNum30bm": null,
+        "userNum": 1082,
+        "userNum30bm": null,
+        "impNum": 7701842,
+        "impNum30bm": null,
+        "readNum": 1338996,
+        "readNum30bm": null,
+        "engageNum": 28370,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-30",
+        "searchScore": "92",
+        "searchScore30bm": null,
+        "noteNum": 1292,
+        "noteNum30bm": null,
+        "userNum": 1173,
+        "userNum30bm": null,
+        "impNum": 10092512,
+        "impNum30bm": null,
+        "readNum": 1623646,
+        "readNum30bm": null,
+        "engageNum": 25196,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-31",
+        "searchScore": "137",
+        "searchScore30bm": null,
+        "noteNum": 1439,
+        "noteNum30bm": null,
+        "userNum": 1281,
+        "userNum30bm": null,
+        "impNum": 7359775,
+        "impNum30bm": null,
+        "readNum": 1156621,
+        "readNum30bm": null,
+        "engageNum": 19583,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-01",
+        "searchScore": "119",
+        "searchScore30bm": null,
+        "noteNum": 1470,
+        "noteNum30bm": null,
+        "userNum": 1300,
+        "userNum30bm": null,
+        "impNum": 6483906,
+        "impNum30bm": null,
+        "readNum": 1084788,
+        "readNum30bm": null,
+        "engageNum": 22661,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-02",
+        "searchScore": "113",
+        "searchScore30bm": null,
+        "noteNum": 1574,
+        "noteNum30bm": null,
+        "userNum": 1380,
+        "userNum30bm": null,
+        "impNum": 7314682,
+        "impNum30bm": null,
+        "readNum": 1065764,
+        "readNum30bm": null,
+        "engageNum": 27870,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-03",
+        "searchScore": "89",
+        "searchScore30bm": null,
+        "noteNum": 1603,
+        "noteNum30bm": null,
+        "userNum": 1393,
+        "userNum30bm": null,
+        "impNum": 6657568,
+        "impNum30bm": null,
+        "readNum": 1008621,
+        "readNum30bm": null,
+        "engageNum": 20394,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-04",
+        "searchScore": "105",
+        "searchScore30bm": null,
+        "noteNum": 1673,
+        "noteNum30bm": null,
+        "userNum": 1438,
+        "userNum30bm": null,
+        "impNum": 6341554,
+        "impNum30bm": null,
+        "readNum": 949687,
+        "readNum30bm": null,
+        "engageNum": 17325,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-05",
+        "searchScore": "92",
+        "searchScore30bm": null,
+        "noteNum": 1629,
+        "noteNum30bm": null,
+        "userNum": 1401,
+        "userNum30bm": null,
+        "impNum": 6180673,
+        "impNum30bm": null,
+        "readNum": 991920,
+        "readNum30bm": null,
+        "engageNum": 21725,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-06",
+        "searchScore": "87",
+        "searchScore30bm": null,
+        "noteNum": 1537,
+        "noteNum30bm": null,
+        "userNum": 1335,
+        "userNum30bm": null,
+        "impNum": 5260669,
+        "impNum30bm": null,
+        "readNum": 916437,
+        "readNum30bm": null,
+        "engageNum": 19642,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-07",
+        "searchScore": "82",
+        "searchScore30bm": null,
+        "noteNum": 1433,
+        "noteNum30bm": null,
+        "userNum": 1266,
+        "userNum30bm": null,
+        "impNum": 4929133,
+        "impNum30bm": null,
+        "readNum": 892893,
+        "readNum30bm": null,
+        "engageNum": 20811,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-08",
+        "searchScore": "87",
+        "searchScore30bm": null,
+        "noteNum": 1458,
+        "noteNum30bm": null,
+        "userNum": 1295,
+        "userNum30bm": null,
+        "impNum": 4566648,
+        "impNum30bm": null,
+        "readNum": 813482,
+        "readNum30bm": null,
+        "engageNum": 16948,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-09",
+        "searchScore": "82",
+        "searchScore30bm": null,
+        "noteNum": 1427,
+        "noteNum30bm": null,
+        "userNum": 1267,
+        "userNum30bm": null,
+        "impNum": 3879758,
+        "impNum30bm": null,
+        "readNum": 617135,
+        "readNum30bm": null,
+        "engageNum": 12764,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-10",
+        "searchScore": "97",
+        "searchScore30bm": null,
+        "noteNum": 1436,
+        "noteNum30bm": null,
+        "userNum": 1286,
+        "userNum30bm": null,
+        "impNum": 3212706,
+        "impNum30bm": null,
+        "readNum": 524049,
+        "readNum30bm": null,
+        "engageNum": 11170,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-11",
+        "searchScore": "82",
+        "searchScore30bm": null,
+        "noteNum": 1338,
+        "noteNum30bm": null,
+        "userNum": 1200,
+        "userNum30bm": null,
+        "impNum": 4119289,
+        "impNum30bm": null,
+        "readNum": 712797,
+        "readNum30bm": null,
+        "engageNum": 19914,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-12",
+        "searchScore": "50",
+        "searchScore30bm": null,
+        "noteNum": 1256,
+        "noteNum30bm": null,
+        "userNum": 1136,
+        "userNum30bm": null,
+        "impNum": 4349483,
+        "impNum30bm": null,
+        "readNum": 642023,
+        "readNum30bm": null,
+        "engageNum": 14281,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-13",
+        "searchScore": "97",
+        "searchScore30bm": null,
+        "noteNum": 1300,
+        "noteNum30bm": null,
+        "userNum": 1176,
+        "userNum30bm": null,
+        "impNum": 4085066,
+        "impNum30bm": null,
+        "readNum": 647790,
+        "readNum30bm": null,
+        "engageNum": 12999,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-14",
+        "searchScore": "79",
+        "searchScore30bm": null,
+        "noteNum": 1338,
+        "noteNum30bm": null,
+        "userNum": 1220,
+        "userNum30bm": null,
+        "impNum": 6375477,
+        "impNum30bm": null,
+        "readNum": 988077,
+        "readNum30bm": null,
+        "engageNum": 17026,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-15",
+        "searchScore": "95",
+        "searchScore30bm": null,
+        "noteNum": 1266,
+        "noteNum30bm": null,
+        "userNum": 1159,
+        "userNum30bm": null,
+        "impNum": 4444829,
+        "impNum30bm": null,
+        "readNum": 660791,
+        "readNum30bm": null,
+        "engageNum": 12761,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-16",
+        "searchScore": "97",
+        "searchScore30bm": null,
+        "noteNum": 1295,
+        "noteNum30bm": null,
+        "userNum": 1196,
+        "userNum30bm": null,
+        "impNum": 5509230,
+        "impNum30bm": null,
+        "readNum": 810283,
+        "readNum30bm": null,
+        "engageNum": 14407,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-17",
+        "searchScore": "105",
+        "searchScore30bm": null,
+        "noteNum": 1285,
+        "noteNum30bm": null,
+        "userNum": 1189,
+        "userNum30bm": null,
+        "impNum": 6159058,
+        "impNum30bm": null,
+        "readNum": 969804,
+        "readNum30bm": null,
+        "engageNum": 16406,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-18",
+        "searchScore": "71",
+        "searchScore30bm": null,
+        "noteNum": 1293,
+        "noteNum30bm": null,
+        "userNum": 1196,
+        "userNum30bm": null,
+        "impNum": 4317541,
+        "impNum30bm": null,
+        "readNum": 745495,
+        "readNum30bm": null,
+        "engageNum": 25860,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-19",
+        "searchScore": "58",
+        "searchScore30bm": null,
+        "noteNum": 1271,
+        "noteNum30bm": null,
+        "userNum": 1177,
+        "userNum30bm": null,
+        "impNum": 4377256,
+        "impNum30bm": null,
+        "readNum": 715709,
+        "readNum30bm": null,
+        "engageNum": 17752,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-20",
+        "searchScore": "55",
+        "searchScore30bm": null,
+        "noteNum": 1220,
+        "noteNum30bm": null,
+        "userNum": 1135,
+        "userNum30bm": null,
+        "impNum": 5051296,
+        "impNum30bm": null,
+        "readNum": 805706,
+        "readNum30bm": null,
+        "engageNum": 25345,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-21",
+        "searchScore": "68",
+        "searchScore30bm": null,
+        "noteNum": 1157,
+        "noteNum30bm": null,
+        "userNum": 1069,
+        "userNum30bm": null,
+        "impNum": 5693006,
+        "impNum30bm": null,
+        "readNum": 1039209,
+        "readNum30bm": null,
+        "engageNum": 28416,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-22",
+        "searchScore": "82",
+        "searchScore30bm": null,
+        "noteNum": 1183,
+        "noteNum30bm": null,
+        "userNum": 1071,
+        "userNum30bm": null,
+        "impNum": 5165219,
+        "impNum30bm": null,
+        "readNum": 809475,
+        "readNum30bm": null,
+        "engageNum": 19851,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-23",
+        "searchScore": "92",
+        "searchScore30bm": null,
+        "noteNum": 1200,
+        "noteNum30bm": null,
+        "userNum": 1073,
+        "userNum30bm": null,
+        "impNum": 6694570,
+        "impNum30bm": null,
+        "readNum": 993412,
+        "readNum30bm": null,
+        "engageNum": 25570,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-24",
+        "searchScore": "89",
+        "searchScore30bm": null,
+        "noteNum": 1222,
+        "noteNum30bm": null,
+        "userNum": 1089,
+        "userNum30bm": null,
+        "impNum": 6479685,
+        "impNum30bm": null,
+        "readNum": 917764,
+        "readNum30bm": null,
+        "engageNum": 21730,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-25",
+        "searchScore": "108",
+        "searchScore30bm": null,
+        "noteNum": 1262,
+        "noteNum30bm": null,
+        "userNum": 1126,
+        "userNum30bm": null,
+        "impNum": 7363653,
+        "impNum30bm": null,
+        "readNum": 803035,
+        "readNum30bm": null,
+        "engageNum": 24938,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-26",
+        "searchScore": "87",
+        "searchScore30bm": null,
+        "noteNum": 1399,
+        "noteNum30bm": null,
+        "userNum": 1234,
+        "userNum30bm": null,
+        "impNum": 5573334,
+        "impNum30bm": null,
+        "readNum": 881071,
+        "readNum30bm": null,
+        "engageNum": 22747,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-27",
+        "searchScore": "92",
+        "searchScore30bm": null,
+        "noteNum": 1469,
+        "noteNum30bm": null,
+        "userNum": 1290,
+        "userNum30bm": null,
+        "impNum": 8067205,
+        "impNum30bm": null,
+        "readNum": 1298485,
+        "readNum30bm": null,
+        "engageNum": 39980,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      }
+    ]
+  },
+  "华为Mate": {
+    "keyword": "华为Mate",
+    "brand": "huawei",
+    "category": "phone",
+    "searchScore": 4823,
+    "searchScore30bm": -72.4,
+    "noteNum": 3204,
+    "noteNum30bm": -49.6,
+    "userNum": 2563,
+    "impNum": 505488894,
+    "readNum": 63096949,
+    "engageNum": 1195482,
+    "engageNum30bm": -67.1,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 93.7
+      },
+      {
+        "name": "摄影",
+        "percent": 1.8
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.1
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 0.9
+      },
+      {
+        "name": "素材",
+        "percent": 0.6
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 59.9
+      },
+      {
+        "name": "摄影师",
+        "percent": 20.3
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 7.6
+      },
+      {
+        "name": "学生",
+        "percent": 7.1
+      },
+      {
+        "name": "模特",
+        "percent": 6.4
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "华为mate90",
+        "score": 3134633,
+        "noteNum": 130740
+      },
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为手机",
+        "score": 1150788,
+        "noteNum": 97026
+      },
+      {
+        "word": "华为pura",
+        "score": 129178,
+        "noteNum": 23289
+      },
+      {
+        "word": "华为nova",
+        "score": 95807,
+        "noteNum": 12665
+      },
+      {
+        "word": "华为手机推荐",
+        "score": 505634,
+        "noteNum": 36334
+      },
+      {
+        "word": "华为阔直板机",
+        "score": 3084017,
+        "noteNum": 66985
+      },
+      {
+        "word": "华为pura90pro",
+        "score": 421277,
+        "noteNum": 33575
+      },
+      {
+        "word": "华为mate30",
+        "score": 42072,
+        "noteNum": 5372
+      },
+      {
+        "word": "小米手机",
+        "score": 0,
+        "noteNum": 0
+      }
+    ],
+    "downWords": [
+      {
+        "word": "华为mate80",
+        "score": 1039470,
+        "noteNum": 49239
+      },
+      {
+        "word": "华为matex8",
+        "score": 198042,
+        "noteNum": 30884
+      },
+      {
+        "word": "华为mate70",
+        "score": 192671,
+        "noteNum": 17698
+      },
+      {
+        "word": "华为mate系列",
+        "score": 41551,
+        "noteNum": 9935
+      },
+      {
+        "word": "华为mate90air",
+        "score": 63950,
+        "noteNum": 8917
+      },
+      {
+        "word": "华为mate60",
+        "score": 138100,
+        "noteNum": 9969
+      },
+      {
+        "word": "华为mate60pro",
+        "score": 140113,
+        "noteNum": 19216
+      },
+      {
+        "word": "华为阔直板",
+        "score": 1591824,
+        "noteNum": 79467
+      },
+      {
+        "word": "华为mate70pro",
+        "score": 166888,
+        "noteNum": 18694
+      },
+      {
+        "word": "华为mate80promax",
+        "score": 529041,
+        "noteNum": 42178
+      }
+    ],
+    "daily": []
+  },
+  "华为FreeClip": {
+    "keyword": "华为FreeClip",
+    "brand": "huawei",
+    "category": "audio",
+    "searchScore": 14935,
+    "searchScore30bm": -5.6,
+    "noteNum": 2855,
+    "noteNum30bm": 20.2,
+    "userNum": 2495,
+    "impNum": 210282988,
+    "readNum": 22952120,
+    "engageNum": 458539,
+    "engageNum30bm": 82.8,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 95.4
+      },
+      {
+        "name": "兴趣爱好",
+        "percent": 0.8
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 0.7
+      },
+      {
+        "name": "时尚",
+        "percent": 0.6
+      },
+      {
+        "name": "运动健身",
+        "percent": 0.5
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 63.4
+      },
+      {
+        "name": "摄影师",
+        "percent": 21.7
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 9.8
+      },
+      {
+        "name": "学生",
+        "percent": 7.1
+      },
+      {
+        "name": "运营",
+        "percent": 5.9
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "华为freeclip二代",
+        "score": 207064,
+        "noteNum": 16915
+      },
+      {
+        "word": "华为freeclip2代",
+        "score": 413234,
+        "noteNum": 23814
+      },
+      {
+        "word": "耳夹式耳机",
+        "score": 1218342,
+        "noteNum": 33249
+      },
+      {
+        "word": "耳夹式耳机推荐",
+        "score": 664692,
+        "noteNum": 23372
+      },
+      {
+        "word": "华为耳机",
+        "score": 641330,
+        "noteNum": 38846
+      },
+      {
+        "word": "安克空气耳夹 aeroclip 2",
+        "score": 3278,
+        "noteNum": 1368
+      },
+      {
+        "word": "耳机推荐",
+        "score": 1983165,
+        "noteNum": 75634
+      },
+      {
+        "word": "华为freelace pro2",
+        "score": 11265,
+        "noteNum": 1158
+      },
+      {
+        "word": "耳机",
+        "score": 1754196,
+        "noteNum": 144629
+      },
+      {
+        "word": "华为积分",
+        "score": 392764,
+        "noteNum": 32497
+      }
+    ],
+    "downWords": [
+      {
+        "word": "华为freeclip2",
+        "score": 169031,
+        "noteNum": 19947
+      },
+      {
+        "word": "华为freeclip1和2区别",
+        "score": 45017,
+        "noteNum": 4048
+      },
+      {
+        "word": "华为freeclip怎么连接",
+        "score": 8323,
+        "noteNum": 316
+      },
+      {
+        "word": "华为freeclip保护套",
+        "score": 6704,
+        "noteNum": 2541
+      },
+      {
+        "word": "华为freeclip2颜色",
+        "score": 31002,
+        "noteNum": 5023
+      },
+      {
+        "word": "华为freeclip1好价",
+        "score": 13919,
+        "noteNum": 2706
+      },
+      {
+        "word": "华为freeclip2好价",
+        "score": 55603,
+        "noteNum": 8120
+      },
+      {
+        "word": "华为freeclip价格",
+        "score": 3682,
+        "noteNum": 2089
+      },
+      {
+        "word": "华为freeclip颜色",
+        "score": 3955,
+        "noteNum": 1359
+      },
+      {
+        "word": "华为freeclip1",
+        "score": 7363,
+        "noteNum": 1908
+      }
+    ],
+    "daily": [
+      {
+        "dateKey": "2026-10-29",
+        "searchScore": "142",
+        "searchScore30bm": null,
+        "noteNum": 398,
+        "noteNum30bm": null,
+        "userNum": 378,
+        "userNum30bm": null,
+        "impNum": 2851200,
+        "impNum30bm": null,
+        "readNum": 348961,
+        "readNum30bm": null,
+        "engageNum": 6927,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-30",
+        "searchScore": "214",
+        "searchScore30bm": null,
+        "noteNum": 432,
+        "noteNum30bm": null,
+        "userNum": 412,
+        "userNum30bm": null,
+        "impNum": 4216565,
+        "impNum30bm": null,
+        "readNum": 391078,
+        "readNum30bm": null,
+        "engageNum": 11913,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-10-31",
+        "searchScore": "235",
+        "searchScore30bm": null,
+        "noteNum": 465,
+        "noteNum30bm": null,
+        "userNum": 438,
+        "userNum30bm": null,
+        "impNum": 3346841,
+        "impNum30bm": null,
+        "readNum": 373874,
+        "readNum30bm": null,
+        "engageNum": 9964,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-01",
+        "searchScore": "203",
+        "searchScore30bm": null,
+        "noteNum": 470,
+        "noteNum30bm": null,
+        "userNum": 444,
+        "userNum30bm": null,
+        "impNum": 3371931,
+        "impNum30bm": null,
+        "readNum": 411676,
+        "readNum30bm": null,
+        "engageNum": 10533,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-02",
+        "searchScore": "187",
+        "searchScore30bm": null,
+        "noteNum": 496,
+        "noteNum30bm": null,
+        "userNum": 470,
+        "userNum30bm": null,
+        "impNum": 3313505,
+        "impNum30bm": null,
+        "readNum": 387861,
+        "readNum30bm": null,
+        "engageNum": 9460,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-03",
+        "searchScore": "177",
+        "searchScore30bm": null,
+        "noteNum": 494,
+        "noteNum30bm": null,
+        "userNum": 471,
+        "userNum30bm": null,
+        "impNum": 2929426,
+        "impNum30bm": null,
+        "readNum": 349231,
+        "readNum30bm": null,
+        "engageNum": 6619,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-04",
+        "searchScore": "108",
+        "searchScore30bm": null,
+        "noteNum": 491,
+        "noteNum30bm": null,
+        "userNum": 468,
+        "userNum30bm": null,
+        "impNum": 2860075,
+        "impNum30bm": null,
+        "readNum": 316475,
+        "readNum30bm": null,
+        "engageNum": 6410,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-05",
+        "searchScore": "108",
+        "searchScore30bm": null,
+        "noteNum": 499,
+        "noteNum30bm": null,
+        "userNum": 473,
+        "userNum30bm": null,
+        "impNum": 3935900,
+        "impNum30bm": null,
+        "readNum": 397758,
+        "readNum30bm": null,
+        "engageNum": 8582,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-06",
+        "searchScore": "113",
+        "searchScore30bm": null,
+        "noteNum": 478,
+        "noteNum30bm": null,
+        "userNum": 449,
+        "userNum30bm": null,
+        "impNum": 6104265,
+        "impNum30bm": null,
+        "readNum": 485978,
+        "readNum30bm": null,
+        "engageNum": 6899,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-07",
+        "searchScore": "137",
+        "searchScore30bm": null,
+        "noteNum": 441,
+        "noteNum30bm": null,
+        "userNum": 412,
+        "userNum30bm": null,
+        "impNum": 4063130,
+        "impNum30bm": null,
+        "readNum": 378264,
+        "readNum30bm": null,
+        "engageNum": 6403,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-08",
+        "searchScore": "179",
+        "searchScore30bm": null,
+        "noteNum": 429,
+        "noteNum30bm": null,
+        "userNum": 403,
+        "userNum30bm": null,
+        "impNum": 2932100,
+        "impNum30bm": null,
+        "readNum": 317556,
+        "readNum30bm": null,
+        "engageNum": 5231,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-09",
+        "searchScore": "185",
+        "searchScore30bm": null,
+        "noteNum": 419,
+        "noteNum30bm": null,
+        "userNum": 392,
+        "userNum30bm": null,
+        "impNum": 2926433,
+        "impNum30bm": null,
+        "readNum": 327981,
+        "readNum30bm": null,
+        "engageNum": 8247,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-10",
+        "searchScore": "211",
+        "searchScore30bm": null,
+        "noteNum": 486,
+        "noteNum30bm": null,
+        "userNum": 453,
+        "userNum30bm": null,
+        "impNum": 3022621,
+        "impNum30bm": null,
+        "readNum": 389935,
+        "readNum30bm": null,
+        "engageNum": 9927,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-11",
+        "searchScore": "211",
+        "searchScore30bm": null,
+        "noteNum": 526,
+        "noteNum30bm": null,
+        "userNum": 490,
+        "userNum30bm": null,
+        "impNum": 3063968,
+        "impNum30bm": null,
+        "readNum": 416194,
+        "readNum30bm": null,
+        "engageNum": 7452,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-12",
+        "searchScore": "124",
+        "searchScore30bm": null,
+        "noteNum": 543,
+        "noteNum30bm": null,
+        "userNum": 507,
+        "userNum30bm": null,
+        "impNum": 3939787,
+        "impNum30bm": null,
+        "readNum": 377330,
+        "readNum30bm": null,
+        "engageNum": 6678,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-13",
+        "searchScore": "169",
+        "searchScore30bm": null,
+        "noteNum": 584,
+        "noteNum30bm": null,
+        "userNum": 542,
+        "userNum30bm": null,
+        "impNum": 4129634,
+        "impNum30bm": null,
+        "readNum": 357430,
+        "readNum30bm": null,
+        "engageNum": 6648,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-14",
+        "searchScore": "156",
+        "searchScore30bm": null,
+        "noteNum": 547,
+        "noteNum30bm": null,
+        "userNum": 511,
+        "userNum30bm": null,
+        "impNum": 4486072,
+        "impNum30bm": null,
+        "readNum": 397311,
+        "readNum30bm": null,
+        "engageNum": 6106,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-15",
+        "searchScore": "142",
+        "searchScore30bm": null,
+        "noteNum": 534,
+        "noteNum30bm": null,
+        "userNum": 501,
+        "userNum30bm": null,
+        "impNum": 2382737,
+        "impNum30bm": null,
+        "readNum": 260460,
+        "readNum30bm": null,
+        "engageNum": 4924,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-16",
+        "searchScore": "174",
+        "searchScore30bm": null,
+        "noteNum": 542,
+        "noteNum30bm": null,
+        "userNum": 507,
+        "userNum30bm": null,
+        "impNum": 2515965,
+        "impNum30bm": null,
+        "readNum": 261660,
+        "readNum30bm": null,
+        "engageNum": 6241,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-17",
+        "searchScore": "153",
+        "searchScore30bm": null,
+        "noteNum": 492,
+        "noteNum30bm": null,
+        "userNum": 461,
+        "userNum30bm": null,
+        "impNum": 2626108,
+        "impNum30bm": null,
+        "readNum": 260806,
+        "readNum30bm": null,
+        "engageNum": 4732,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-18",
+        "searchScore": "161",
+        "searchScore30bm": null,
+        "noteNum": 475,
+        "noteNum30bm": null,
+        "userNum": 448,
+        "userNum30bm": null,
+        "impNum": 2536663,
+        "impNum30bm": null,
+        "readNum": 231269,
+        "readNum30bm": null,
+        "engageNum": 4253,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-19",
+        "searchScore": "145",
+        "searchScore30bm": null,
+        "noteNum": 463,
+        "noteNum30bm": null,
+        "userNum": 435,
+        "userNum30bm": null,
+        "impNum": 2883240,
+        "impNum30bm": null,
+        "readNum": 255832,
+        "readNum30bm": null,
+        "engageNum": 5282,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-20",
+        "searchScore": "156",
+        "searchScore30bm": null,
+        "noteNum": 399,
+        "noteNum30bm": null,
+        "userNum": 371,
+        "userNum30bm": null,
+        "impNum": 2547491,
+        "impNum30bm": null,
+        "readNum": 220561,
+        "readNum30bm": null,
+        "engageNum": 3635,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-21",
+        "searchScore": "171",
+        "searchScore30bm": null,
+        "noteNum": 397,
+        "noteNum30bm": null,
+        "userNum": 371,
+        "userNum30bm": null,
+        "impNum": 2704059,
+        "impNum30bm": null,
+        "readNum": 234330,
+        "readNum30bm": null,
+        "engageNum": 4364,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-22",
+        "searchScore": "145",
+        "searchScore30bm": null,
+        "noteNum": 389,
+        "noteNum30bm": null,
+        "userNum": 364,
+        "userNum30bm": null,
+        "impNum": 2678970,
+        "impNum30bm": null,
+        "readNum": 242277,
+        "readNum30bm": null,
+        "engageNum": 9068,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-23",
+        "searchScore": "238",
+        "searchScore30bm": null,
+        "noteNum": 405,
+        "noteNum30bm": null,
+        "userNum": 379,
+        "userNum30bm": null,
+        "impNum": 2813158,
+        "impNum30bm": null,
+        "readNum": 260944,
+        "readNum30bm": null,
+        "engageNum": 3725,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-24",
+        "searchScore": "142",
+        "searchScore30bm": null,
+        "noteNum": 361,
+        "noteNum30bm": null,
+        "userNum": 336,
+        "userNum30bm": null,
+        "impNum": 2652066,
+        "impNum30bm": null,
+        "readNum": 251755,
+        "readNum30bm": null,
+        "engageNum": 3496,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-25",
+        "searchScore": "129",
+        "searchScore30bm": null,
+        "noteNum": 361,
+        "noteNum30bm": null,
+        "userNum": 338,
+        "userNum30bm": null,
+        "impNum": 2849617,
+        "impNum30bm": null,
+        "readNum": 351368,
+        "readNum30bm": null,
+        "engageNum": 5372,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-26",
+        "searchScore": "169",
+        "searchScore30bm": null,
+        "noteNum": 410,
+        "noteNum30bm": null,
+        "userNum": 387,
+        "userNum30bm": null,
+        "impNum": 4443448,
+        "impNum30bm": null,
+        "readNum": 669115,
+        "readNum30bm": null,
+        "engageNum": 9328,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      },
+      {
+        "dateKey": "2026-11-27",
+        "searchScore": "150",
+        "searchScore30bm": null,
+        "noteNum": 417,
+        "noteNum30bm": null,
+        "userNum": 391,
+        "userNum30bm": null,
+        "impNum": 3230295,
+        "impNum30bm": null,
+        "readNum": 461754,
+        "readNum30bm": null,
+        "engageNum": 5741,
+        "engageNum30bm": null,
+        "likeNum": null,
+        "favNum": null,
+        "cmtNum": null,
+        "shareNum": null,
+        "followCnt": null,
+        "brandTag": 0
+      }
+    ]
+  },
+  "华为手表": {
+    "keyword": "华为手表",
+    "brand": "huawei",
+    "category": "wearable",
+    "searchScore": 1302916,
+    "searchScore30bm": -11.8,
+    "noteNum": 57041,
+    "noteNum30bm": 7.5,
+    "userNum": 37617,
+    "impNum": 1817921914,
+    "readNum": 302878645,
+    "engageNum": 8427443,
+    "engageNum30bm": 25.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 62.4
+      },
+      {
+        "name": "家居家装",
+        "percent": 19.1
+      },
+      {
+        "name": "时尚",
+        "percent": 6.8
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.9
+      },
+      {
+        "name": "运动健身",
+        "percent": 1.8
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 38.9
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 18.5
+      },
+      {
+        "name": "摄影师",
+        "percent": 12.7
+      },
+      {
+        "name": "妈妈",
+        "percent": 11.5
+      },
+      {
+        "name": "家庭",
+        "percent": 6.9
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "华为手环",
+        "score": 423732,
+        "noteNum": 21785
+      },
+      {
+        "word": "苹果手表",
+        "score": 2497337,
+        "noteNum": 78306
+      },
+      {
+        "word": "华为",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "华为手机",
+        "score": 1150788,
+        "noteNum": 97026
+      },
+      {
+        "word": "手表",
+        "score": 2172558,
+        "noteNum": 225266
+      },
+      {
+        "word": "华为手表表带",
+        "score": 66477,
+        "noteNum": 17066
+      },
+      {
+        "word": "小米手环",
+        "score": 1546325,
+        "noteNum": 46448
+      },
+      {
+        "word": "华为积分",
+        "score": 392764,
+        "noteNum": 32497
+      },
+      {
+        "word": "荣耀手表",
+        "score": 136856,
+        "noteNum": 8275
+      },
+      {
+        "word": "华为积分可以兑换什么",
+        "score": 259299,
+        "noteNum": 17270
+      }
+    ],
+    "downWords": [
+      {
+        "word": "华为手表系列介绍大全",
+        "score": 150598,
+        "noteNum": 12448
+      },
+      {
+        "word": "华为手表gt7",
+        "score": 218787,
+        "noteNum": 19703
+      },
+      {
+        "word": "华为手表air",
+        "score": 22189,
+        "noteNum": 4394
+      },
+      {
+        "word": "华为手表fit5",
+        "score": 252134,
+        "noteNum": 15680
+      },
+      {
+        "word": "华为手表watch6",
+        "score": 169878,
+        "noteNum": 16086
+      },
+      {
+        "word": "华为手表女士推荐哪款",
+        "score": 272544,
+        "noteNum": 16314
+      },
+      {
+        "word": "华为watch air",
+        "score": 196592,
+        "noteNum": 11627
+      },
+      {
+        "word": "华为手表gt6",
+        "score": 111547,
+        "noteNum": 9105
+      },
+      {
+        "word": "小米手表",
+        "score": 522758,
+        "noteNum": 21711
+      },
+      {
+        "word": "华为手表推荐",
+        "score": 197484,
+        "noteNum": 16169
+      }
+    ],
+    "daily": []
+  },
+  "AirPods": {
+    "keyword": "AirPods",
+    "brand": "apple",
+    "category": "audio",
+    "searchScore": 108914,
+    "searchScore30bm": -12.6,
+    "noteNum": 16066,
+    "noteNum30bm": -1.7,
+    "userNum": 13160,
+    "impNum": 521194217,
+    "readNum": 92406470,
+    "engageNum": 2674533,
+    "engageNum30bm": -12.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 97.7
+      },
+      {
+        "name": "家居家装",
+        "percent": 0.6
+      },
+      {
+        "name": "生活记录",
+        "percent": 0.3
+      },
+      {
+        "name": "时尚",
+        "percent": 0.3
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 0.2
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 66
+      },
+      {
+        "name": "摄影师",
+        "percent": 15.9
+      },
+      {
+        "name": "学生",
+        "percent": 7.9
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 7.3
+      },
+      {
+        "name": "运营",
+        "percent": 6.3
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "苹果耳机",
+        "score": 1146065,
+        "noteNum": 38731
+      },
+      {
+        "word": "耳机推荐",
+        "score": 1983165,
+        "noteNum": 75634
+      },
+      {
+        "word": "airpod",
+        "score": 39876,
+        "noteNum": 10225
+      },
+      {
+        "word": "air",
+        "score": 284889,
+        "noteNum": 26246
+      },
+      {
+        "word": "耳机",
+        "score": 1754196,
+        "noteNum": 144629
+      },
+      {
+        "word": "蓝牙耳机推荐",
+        "score": 1229779,
+        "noteNum": 43080
+      },
+      {
+        "word": "momo",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "蓝牙耳机",
+        "score": 766894,
+        "noteNum": 62129
+      },
+      {
+        "word": "applewatch",
+        "score": 3199919,
+        "noteNum": 59446
+      },
+      {
+        "word": "earpods",
+        "score": 139132,
+        "noteNum": 5085
+      }
+    ],
+    "downWords": [
+      {
+        "word": "airpods5",
+        "score": 4757195,
+        "noteNum": 39133
+      },
+      {
+        "word": "airpods4",
+        "score": 379234,
+        "noteNum": 14876
+      },
+      {
+        "word": "airpods推荐买几代",
+        "score": 185631,
+        "noteNum": 6956
+      },
+      {
+        "word": "airpodspro3",
+        "score": 808144,
+        "noteNum": 24260
+      },
+      {
+        "word": "airpods pro3",
+        "score": 813335,
+        "noteNum": 17417
+      },
+      {
+        "word": "airpods3",
+        "score": 88082,
+        "noteNum": 5210
+      },
+      {
+        "word": "airpods pro",
+        "score": 92889,
+        "noteNum": 10304
+      },
+      {
+        "word": "airpodspro",
+        "score": 89442,
+        "noteNum": 14469
+      },
+      {
+        "word": "airpods2",
+        "score": 111399,
+        "noteNum": 6395
+      },
+      {
+        "word": "airpods使用时间",
+        "score": 8376,
+        "noteNum": 615
+      }
+    ],
+    "daily": []
+  },
+  "Apple Watch": {
+    "keyword": "Apple Watch",
+    "brand": "apple",
+    "category": "wearable",
+    "searchScore": 80052,
+    "searchScore30bm": -12.6,
+    "noteNum": 26941,
+    "noteNum30bm": 5,
+    "userNum": 17453,
+    "impNum": 820101285,
+    "readNum": 147246519,
+    "engageNum": 4541601,
+    "engageNum30bm": -7.3,
+    "contentTags": [
+      {
+        "name": "家居家装",
+        "percent": 51.1
+      },
+      {
+        "name": "科技数码",
+        "percent": 51
+      },
+      {
+        "name": "时尚",
+        "percent": 1
+      },
+      {
+        "name": "运动健身",
+        "percent": 0.9
+      },
+      {
+        "name": "生活记录",
+        "percent": 0.5
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 59.9
+      },
+      {
+        "name": "摄影师",
+        "percent": 14
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 13.3
+      },
+      {
+        "name": "学生",
+        "percent": 8.9
+      },
+      {
+        "name": "留学背景",
+        "percent": 5.5
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [
+      {
+        "word": "apple",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "applewatch",
+        "score": 3199919,
+        "noteNum": 59446
+      },
+      {
+        "word": "苹果手表",
+        "score": 2497337,
+        "noteNum": 78306
+      },
+      {
+        "word": "iwatch",
+        "score": 2223828,
+        "noteNum": 56790
+      },
+      {
+        "word": "手表",
+        "score": 2172558,
+        "noteNum": 225266
+      },
+      {
+        "word": "whoop",
+        "score": 0,
+        "noteNum": 0
+      },
+      {
+        "word": "apple watch s10",
+        "score": 56275,
+        "noteNum": 8794
+      },
+      {
+        "word": "apple watch表带推荐",
+        "score": 5876,
+        "noteNum": 5214
+      },
+      {
+        "word": "oppo watch 5",
+        "score": 157657,
+        "noteNum": 11506
+      },
+      {
+        "word": "小米手环",
+        "score": 1546325,
+        "noteNum": 46448
+      }
+    ],
+    "downWords": [
+      {
+        "word": "applewatchs12",
+        "score": 750311,
+        "noteNum": 32243
+      },
+      {
+        "word": "applewatch买哪一款",
+        "score": 217094,
+        "noteNum": 11859
+      },
+      {
+        "word": "appwatch",
+        "score": 12239,
+        "noteNum": 3810
+      },
+      {
+        "word": "applewatch表带",
+        "score": 455995,
+        "noteNum": 38677
+      },
+      {
+        "word": "applewatch表盘",
+        "score": 274049,
+        "noteNum": 21598
+      },
+      {
+        "word": "applewatchse3",
+        "score": 153696,
+        "noteNum": 7838
+      },
+      {
+        "word": "apple watch s12",
+        "score": 429699,
+        "noteNum": 27467
+      },
+      {
+        "word": "apple watch表带",
+        "score": 34246,
+        "noteNum": 11362
+      },
+      {
+        "word": "apple watch se3",
+        "score": 17157,
+        "noteNum": 4276
+      },
+      {
+        "word": "apple watch表盘",
+        "score": 23713,
+        "noteNum": 7964
+      }
+    ],
+    "daily": []
+  },
+  "OPPO手机": {
+    "keyword": "OPPO手机",
+    "brand": "oppo",
+    "category": "phone",
+    "searchScore": 81843,
+    "searchScore30bm": -2.7,
+    "noteNum": 22298,
+    "noteNum30bm": 4.3,
+    "userNum": 15691,
+    "impNum": 1611659947,
+    "readNum": 223374480,
+    "engageNum": 8922128,
+    "engageNum30bm": 30,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 86.5
+      },
+      {
+        "name": "摄影",
+        "percent": 6.2
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 3.3
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.8
+      },
+      {
+        "name": "音乐",
+        "percent": 1.4
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 48.5
+      },
+      {
+        "name": "摄影师",
+        "percent": 25.6
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 13.1
+      },
+      {
+        "name": "学生",
+        "percent": 8.7
+      },
+      {
+        "name": "运营",
+        "percent": 8
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [],
+    "downWords": [],
+    "daily": []
+  },
+  "vivo手机": {
+    "keyword": "vivo手机",
+    "brand": "vivo",
+    "category": "phone",
+    "searchScore": 320310,
+    "searchScore30bm": 12,
+    "noteNum": 34265,
+    "noteNum30bm": 8.2,
+    "userNum": 22963,
+    "impNum": 1611310056,
+    "readNum": 232115544,
+    "engageNum": 8567866,
+    "engageNum30bm": 5.3,
+    "contentTags": [
+      {
+        "name": "科技数码",
+        "percent": 86.4
+      },
+      {
+        "name": "摄影",
+        "percent": 6.1
+      },
+      {
+        "name": "影视综资讯",
+        "percent": 2
+      },
+      {
+        "name": "出行旅游",
+        "percent": 1.9
+      },
+      {
+        "name": "音乐",
+        "percent": 1.9
+      }
+    ],
+    "personalTags": [
+      {
+        "name": "数码爱好者",
+        "percent": 56.4
+      },
+      {
+        "name": "摄影师",
+        "percent": 29.5
+      },
+      {
+        "name": "户外爱好者",
+        "percent": 16.6
+      },
+      {
+        "name": "学生",
+        "percent": 7
+      },
+      {
+        "name": "二次元人群",
+        "percent": 4.3
+      }
+    ],
+    "gender": null,
+    "ageStat": [],
+    "upWords": [],
+    "downWords": [],
+    "daily": []
+  }
+}

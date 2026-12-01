@@ -1,0 +1,77 @@
+{
+  "generatedAt": "2026-12-01T02:25:17.658Z",
+  "fetchedAt": "2026-11-29T11:43:59.671Z",
+  "scoringModel": "5-form x 5-axis weighted + caps + tiered thresholds",
+  "rawTotal": 208,
+  "droppedIrrelevant": 77,
+  "keptTotal": 131,
+  "aiJudgedCount": 99,
+  "withCommentsCount": 12,
+  "authenticCount": 53,
+  "authenticRate": 40.5,
+  "adOrSoftCount": 59,
+  "switchCount": 11,
+  "clusterCount": 7,
+  "editionIds": [
+    "2026-11",
+    "2026-W48"
+  ],
+  "appleActionableTags": 152,
+  "byBrand": {
+    "huawei": {
+      "total": 62,
+      "authentic": 24,
+      "authenticRate": 38.7,
+      "mixed": 4,
+      "softAd": 10,
+      "officialAd": 24,
+      "avgPurity": 53,
+      "avgMarketingFlavor": 47,
+      "avgCmtRatio": 42
+    },
+    "apple": {
+      "total": 58,
+      "authentic": 35,
+      "authenticRate": 60.3,
+      "mixed": 4,
+      "softAd": 14,
+      "officialAd": 5,
+      "avgPurity": 67,
+      "avgMarketingFlavor": 33,
+      "avgCmtRatio": 39.3
+    },
+    "xiaomi": {
+      "total": 16,
+      "authentic": 9,
+      "authenticRate": 56.3,
+      "mixed": 0,
+      "softAd": 3,
+      "officialAd": 4,
+      "avgPurity": 59,
+      "avgMarketingFlavor": 41,
+      "avgCmtRatio": 30.8
+    },
+    "oppo": {
+      "total": 20,
+      "authentic": 11,
+      "authenticRate": 55,
+      "mixed": 6,
+      "softAd": 1,
+      "officialAd": 2,
+      "avgPurity": 71,
+      "avgMarketingFlavor": 29,
+      "avgCmtRatio": 174.5
+    },
+    "vivo": {
+      "total": 13,
+      "authentic": 3,
+      "authenticRate": 23.1,
+      "mixed": 7,
+      "softAd": 1,
+      "officialAd": 2,
+      "avgPurity": 61,
+      "avgMarketingFlavor": 39,
+      "avgCmtRatio": 255
+    }
+  }
+}
